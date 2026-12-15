@@ -1,0 +1,95 @@
+# Day 1 — Syntax, environments and Git
+
+## 1. Indentation, comments, identifiers and keywords
+Objective: understand how Python recognizes blocks and names. Indentation is syntax, not decoration. Use four spaces per level; mixing tabs and spaces can cause TabError. Comments begin with # outside strings. Identifiers are case-sensitive and cannot be reserved keywords.
+
+```python
+import keyword
+if True:
+    token_count = 100
+    print(token_count)
+print(keyword.iskeyword("class"))
+print("token_count".isidentifier())
+```
+Expected: 100, True, True on separate lines.
+Exercise: remove the indentation and explain IndentationError. Try naming a variable class.
+Interview: Why does Python require indentation? It uses indentation to delimit suites rather than braces. Are soft keywords always reserved? No, their meaning depends on grammatical context.
+[Reference](https://docs.python.org/3/reference/lexical_analysis.html)
+
+## 2. Input and output
+Objective: distinguish text input, numeric conversion and output formatting. input returns a string; print writes textual representations to a stream.
+
+```python
+tokens = int(input("Tokens: "))
+print(f"Estimated cost: {tokens * 0.002:.2f}")
+```
+Input 1000 produces Estimated cost: 2.00 (hypothetical rate).
+Exercise: enter abc; observe ValueError. Add validation after studying exceptions.
+Interview: Why does input("...") + 1 fail? A string and integer cannot be added directly. Why use logging instead of print in production? Logging supports severity, handlers and structured operational context.
+[Reference](https://docs.python.org/3/library/functions.html)
+
+## 3. Imports
+Objective: understand modules, namespaces and import-time execution. Python normally caches loaded modules in sys.modules within a process. Top-level module code executes on initial import.
+
+Create helper.py:
+```python
+def double(x):
+    return x * 2
+```
+Create main.py beside it:
+```python
+from helper import double
+print(double(5))
+```
+Run python main.py; expected 10.
+Exercise: add print("loaded") to helper.py and import helper twice in a fresh script. Observe one initial message.
+Interview: What causes circular import failures? Modules may access names in partially initialized modules. Avoid cyclic dependencies and unnecessary import-time work.
+[Reference](https://docs.python.org/3/tutorial/modules.html)
+
+## 4. Virtual environments and pip
+Objective: isolate project dependencies and ensure pip targets the intended interpreter.
+
+```bash
+python -m venv .venv
+# macOS/Linux:
+source .venv/bin/activate
+# Windows PowerShell (instead):
+# .venv\Scripts\Activate.ps1
+python -m pip --version
+python -c "import sys; print(sys.executable)"
+python -m pip freeze
+```
+Expected: interpreter and pip paths refer to .venv after activation. A fresh environment may have no project packages.
+Exercise: create a second environment and compare interpreter paths. Never commit .venv.
+Interview: Why python -m pip? It selects pip using the chosen Python interpreter. Is venv a security sandbox? No; it isolates Python dependencies, not OS permissions.
+[Reference](https://docs.python.org/3/tutorial/venv.html)
+
+## 5. Git and gitignore
+Objective: distinguish working tree, staging area, local history and remote. A commit records staged changes; push transfers commits to a remote.
+Create .gitignore containing:
+```text
+.venv/
+__pycache__/
+.env
+```
+In your local clone, after creating the exercises:
+```bash
+git status
+git add main.py helper.py .gitignore
+git diff --cached
+git commit -m "day-1: practice syntax imports and environment"
+git status
+```
+Expected: a new local commit, with no staged changes afterward if no other files changed.
+Exercise: modify main.py and compare git diff with git diff --cached before and after staging.
+Interview: Does gitignore remove tracked secrets? No. Remove tracked files appropriately and rotate exposed credentials; history may still contain them. What is the difference between commit and push? Local snapshot versus transferring commits to a remote.
+[Git reference](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
+
+## Completion assessment
+- [ ] Explain indentation and keywords.
+- [ ] Build a CLI accepting numeric input.
+- [ ] Import a reusable function.
+- [ ] Demonstrate an isolated environment.
+- [ ] Inspect staged changes and commit without secrets.
+
+Examples are illustrative and have not been independently executed. Interview questions are representative, not verified company-specific questions.
