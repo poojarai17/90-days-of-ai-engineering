@@ -1,7 +1,3 @@
-# Day 1 · Topic 0 — Install Python and set up your workspace
-
-Start here before running any examples. Python installation provides the interpreter; a virtual environment later isolates a project's dependencies. They are not the same thing.
-
 ## Install Python
 Use CPython 3.12 or 3.13 as a conservative starting point for this course; later AI libraries may have their own version requirements.
 
@@ -34,13 +30,5 @@ Create hello.py with:
 print("Hello, Python!")
 ```
 print is a built-in function that displays output. Save the file. Open the integrated terminal in VS Code and run python hello.py (or py hello.py / python3 hello.py). Expected output: Hello, Python!
-
-## Next steps
-Read [interpreter, scripts and REPL](01-interpreter-script-repl.md), then [syntax, environments and Git](02-syntax-environment-git.md). The latter explains how to create an isolated virtual environment and install packages using pip.
-
-## Completion checklist
-- [ ] Python 3 installed and version verified.
 - [ ] Editor configured with the correct interpreter.
 - [ ] hello.py executed successfully.
-
-Commands are illustrative and have not been tested on each operating system. Installer screens and available versions may vary.
