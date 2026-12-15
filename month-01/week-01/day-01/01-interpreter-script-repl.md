@@ -40,7 +40,7 @@ def add(a, b):
 print(add(10, 20))  # 30
 ```
 
-Conceptually, the engine loads a and b onto the operand stack, performs addition using Python's object/type rules, and returns the result. Exact bytecode instructions depend on the CPython version. Use dis.dis(add) to inspect them.
+Conceptually, the engine loads a and b onto the operand stack, performs addition using Python's object/type rules, and returns the result. Exact bytecode instructions depend on the CPython version. The next section on inspecting bytecode explains how to view these instructions using Python's standard library.
 
 Interview takeaway: Python is a language, CPython is an implementation, and PVM refers to its bytecode execution machinery. Compiling and interpreting are not mutually exclusive.
 
@@ -100,6 +100,16 @@ The prompts and output are illustrative; type only the expressions after the pro
 A notebook may work only because an earlier cell created a variable. Restart the kernel and run all cells in order to detect hidden dependencies. For production, extract reusable logic into modules and test it.
 
 ## 5. Inspect bytecode
+
+Before writing any code, understand the tools involved:
+
+- A module is a unit of reusable Python code. Python ships with a collection of modules called the standard library.
+- `dis` is the standard library's bytecode disassembler module, not a keyword. A disassembler translates bytecode into a human-readable instruction listing. No additional installation is needed.
+- `import dis` makes the module available in your program.
+- `def add(a, b):` defines a function named add with two parameters; `return a + b` returns their sum.
+- `dis.dis(add)` calls the dis function inside the dis module, passing the add function itself rather than calling add. It displays the function's bytecode without executing its body.
+- `print(add(2, 3))` actually calls add and prints its result.
+
 Create inspect_code.py:
 ```python
 import dis
@@ -110,7 +120,7 @@ def add(a, b):
 dis.dis(add)
 print(add(2, 3))
 ```
-Run python inspect_code.py. Expect a listing of bytecode instructions and the final value 5. Exact instructions differ by Python version. Look for loading arguments, performing addition and returning the result.
+Run `python inspect_code.py` in your terminal. Expect a listing of bytecode instructions and the final value 5. Typical instructions include LOAD_FAST (load a local variable), BINARY_OP (perform an operation such as addition in recent CPython versions), and RETURN_VALUE (return the result). These are instruction names, not Python source-code keywords. Exact instructions differ by Python version. Look for loading arguments, performing addition and returning the result.
 
 CPython may cache bytecode for imported modules in __pycache__ as .pyc files. This can reduce compilation overhead on later imports; it does not eliminate execution. Running a file directly does not normally create a .pyc for that main script.
 
