@@ -3,12 +3,37 @@
 ## Contents
 
 - [1. Python installation and project setup](#1-python-installation-and-project-setup)
+  - [1.1 Install Python](#11-install-python)
+  - [1.2 Verify installation](#12-verify-installation)
+  - [1.3 Set up an editor](#13-set-up-an-editor)
+  - [1.4 Create your first Python project](#14-create-your-first-python-project)
+  - [1.5 Prepare two separate projects for the virtual environment exercise](#15-prepare-two-separate-projects-for-the-virtual-environment-exercise)
 - [2. Interpreter, scripts and REPL](#2-interpreter-scripts-and-repl)
+  - [2.1 What is the interpreter?](#21-what-is-the-interpreter)
+  - [2.2 What is a script?](#22-what-is-a-script)
+  - [2.3 What is a REPL?](#23-what-is-a-repl)
+  - [2.4 Compare execution environments](#24-compare-execution-environments)
+  - [2.5 Inspect bytecode](#25-inspect-bytecode)
+  - [2.6 Hands-on exercise](#26-hands-on-exercise)
+  - [2.7 Interview questions and model answers](#27-interview-questions-and-model-answers)
 - [3. Syntax, environments and Git](#3-syntax-environments-and-git)
+  - [3.1 Indentation, comments, identifiers and keywords](#31-indentation-comments-identifiers-and-keywords)
+  - [3.2 Input and output — built-in functions](#32-input-and-output--built-in-functions)
+  - [3.3 Imports](#33-imports)
+  - [3.4 Virtual environments and pip](#34-virtual-environments-and-pip)
+  - [3.5 Git and gitignore](#35-git-and-gitignore)
 
 ---
 
 ## 1. Python installation and project setup
+
+**In this section**
+
+- [1.1 Install Python](#11-install-python)
+- [1.2 Verify installation](#12-verify-installation)
+- [1.3 Set up an editor](#13-set-up-an-editor)
+- [1.4 Create your first Python project](#14-create-your-first-python-project)
+- [1.5 Prepare two separate projects for the virtual environment exercise](#15-prepare-two-separate-projects-for-the-virtual-environment-exercise)
 
 
 ### 1.1 Install Python
@@ -115,8 +140,22 @@ These are independent projects. Later, in the Virtual environments and pip secti
 
 ## 2. Interpreter, scripts and REPL
 
+**In this section**
+
+- [2.1 What is the interpreter?](#21-what-is-the-interpreter)
+- [2.2 What is a script?](#22-what-is-a-script)
+- [2.3 What is a REPL?](#23-what-is-a-repl)
+- [2.4 Compare execution environments](#24-compare-execution-environments)
+- [2.5 Inspect bytecode](#25-inspect-bytecode)
+- [2.6 Hands-on exercise](#26-hands-on-exercise)
+- [2.7 Interview questions and model answers](#27-interview-questions-and-model-answers)
+
 
 ### 2.1 What is the interpreter?
+
+**In this section**
+
+- [2.1.1 What is the Python Virtual Machine (PVM)?](#211-what-is-the-python-virtual-machine-pvm)
 Python is a language; CPython is its standard and widely used implementation. The interpreter is the runtime that executes Python code. In CPython, source code is parsed and compiled to a code object containing bytecode, which the evaluation machinery executes.
 
 The execution flow (vertical, plain text for reliable rendering):
@@ -159,6 +198,10 @@ print(add(10, 20))  # 30
 Conceptually, the engine loads a and b onto the operand stack, performs addition using Python's object/type rules, and returns the result. Exact bytecode instructions depend on the CPython version. The next section on inspecting bytecode explains how to view these instructions using Python's standard library.
 
 ### 2.2 What is a script?
+
+**In this section**
+
+- [2.2.1 Command-line options and arguments](#221-command-line-options-and-arguments)
 A script is a file of Python source code. Create main.py:
 ```python
 name = "AI Engineer"
@@ -317,8 +360,22 @@ CPython may cache bytecode for imported modules in __pycache__ as .pyc files. Th
 
 ## 3. Syntax, environments and Git
 
+**In this section**
+
+- [3.1 Indentation, comments, identifiers and keywords](#31-indentation-comments-identifiers-and-keywords)
+- [3.2 Input and output — built-in functions](#32-input-and-output--built-in-functions)
+- [3.3 Imports](#33-imports)
+- [3.4 Virtual environments and pip](#34-virtual-environments-and-pip)
+- [3.5 Git and gitignore](#35-git-and-gitignore)
+
 
 ### 3.1 Indentation, comments, identifiers and keywords
+
+**In this section**
+
+- [3.1.1 What is an identifier?](#311-what-is-an-identifier)
+- [3.1.2 What is a keyword?](#312-what-is-a-keyword)
+- [3.1.3 Identifier rules](#313-identifier-rules)
 **Learning objective:** understand how Python recognizes blocks and names. Indentation is syntax, not decoration. Use four spaces per level as recommended by PEP 8 (Python's style guide); exactly four spaces is a convention, not a language requirement. Mixing tabs and spaces can cause TabError. A comment is explanatory text ignored during execution; it begins with # outside strings.
 
 #### 3.1.1 What is an identifier?
@@ -353,6 +410,11 @@ print("token_count".isidentifier())
 [Reference](https://docs.python.org/3/reference/lexical_analysis.html)
 
 ### 3.2 Input and output — built-in functions
+
+**In this section**
+
+- [3.2.1 print()](#321-print)
+- [3.2.2 input()](#322-input)
 
 Built-ins are available without importing a module. A function performs an operation when called. Arguments are values passed to it; parameters are the named inputs it accepts.
 
@@ -499,6 +561,14 @@ int converts integer text; the f-string evaluates the expression and .2f formats
 [Official built-in functions reference](https://docs.python.org/3/library/functions.html)
 
 ### 3.3 Imports
+
+**In this section**
+
+- [3.3.1 What is a module?](#331-what-is-a-module)
+- [3.3.2 What is a namespace?](#332-what-is-a-namespace)
+- [3.3.3 What is import-time execution?](#333-what-is-import-time-execution)
+- [3.3.4 Combined example](#334-combined-example)
+- [3.3.5 Importing a specific function](#335-importing-a-specific-function)
 **Learning objective:** understand how Python organizes reusable code, keeps names separate, and loads code from other modules.
 
 #### 3.3.1 What is a module?
@@ -616,6 +686,17 @@ Run python main.py; expected 10.
 [Reference](https://docs.python.org/3/tutorial/modules.html)
 
 ### 3.4 Virtual environments and pip
+
+**In this section**
+
+- [3.4.1 Why do we need a virtual environment?](#341-why-do-we-need-a-virtual-environment)
+- [3.4.2 What is pip?](#342-what-is-pip)
+- [3.4.3 Understanding the commands](#343-understanding-the-commands)
+- [3.4.4 First-time setup (create once)](#344-first-time-setup-create-once)
+- [3.4.5 Activate the environment (each new terminal session)](#345-activate-the-environment-each-new-terminal-session)
+- [3.4.6 Verify and install packages](#346-verify-and-install-packages)
+- [3.4.7 Reuse the existing environment tomorrow](#347-reuse-the-existing-environment-tomorrow)
+- [3.4.8 Example: two projects with different dependencies](#348-example-two-projects-with-different-dependencies)
 **Learning objective:** isolate project dependencies and ensure pip targets the intended interpreter.
 
 #### 3.4.1 Why do we need a virtual environment?
@@ -728,6 +809,11 @@ deactivate
 [Reference](https://docs.python.org/3/tutorial/venv.html)
 
 ### 3.5 Git and gitignore
+
+**In this section**
+
+- [3.5.1 Interactive Git learning resources](#351-interactive-git-learning-resources)
+- [3.5.2 Advanced Git practice roadmap](#352-advanced-git-practice-roadmap)
 **Learning objective:** distinguish working tree, staging area, local history and remote. A commit records staged changes; push transfers commits to a remote.
 Create .gitignore containing:
 ```text
