@@ -50,18 +50,6 @@ print(add(10, 20))  # 30
 
 Conceptually, the engine loads a and b onto the operand stack, performs addition using Python's object/type rules, and returns the result. Exact bytecode instructions depend on the CPython version. Use dis.dis(add) to inspect them.
 
-### Python versus Java
-
-| Concept | Python | Java |
-|---|---|---|
-| Language | Python | Java |
-| Implementation | CPython | OpenJDK (rough analogy) |
-| Compiler | CPython compiler | javac |
-| Bytecode | Python bytecode | JVM bytecode |
-| Execution | CPython evaluation engine | JVM execution engine (e.g. HotSpot) |
-
-Java commonly compiles to .class files before execution. CPython commonly compiles automatically during execution startup or import. HotSpot uses interpretation and JIT compilation; traditional CPython primarily interprets bytecode, with optional JIT capabilities in some newer builds.
-
 Interview takeaway: Python is a language, CPython is an implementation, and PVM refers to its bytecode execution machinery. Compiling and interpreting are not mutually exclusive.
 
 Further reading: [CPython interpreter internals](https://devguide.python.org/internals/interpreter/).
@@ -126,10 +114,7 @@ Run python inspect_code.py. Expect a listing of bytecode instructions and the fi
 
 CPython may cache bytecode for imported modules in __pycache__ as .pyc files. This can reduce compilation overhead on later imports; it does not eliminate execution. Running a file directly does not normally create a .pyc for that main script.
 
-## 6. Java comparison (optional)
-Java commonly compiles source to JVM bytecode before launching the JVM. CPython commonly compiles source to Python bytecode as part of execution. Both have runtime machinery, but their bytecode, type systems and optimization strategies differ.
-
-## 7. Hands-on exercise
+## 6. Hands-on exercise
 1. Run 2 + 3 in the REPL. Observe 5.
 2. Put only 2 + 3 in a script. Run it; observe no output.
 3. Change the script to print(2 + 3). Observe 5.
@@ -137,7 +122,7 @@ Java commonly compiles source to JVM bytecode before launching the JVM. CPython 
 5. Disassemble the add function above and explain the output in your own words.
 6. Optional: create a notebook with two dependent cells; restart the kernel and run the second cell first. Explain the failure.
 
-## 8. Interview questions and model answers
+## 7. Interview questions and model answers
 
 **Is Python compiled or interpreted?** In CPython, source is compiled to bytecode and then executed by the runtime. Python as a language does not mandate one implementation strategy.
 
@@ -153,7 +138,7 @@ Java commonly compiles source to JVM bytecode before launching the JVM. CPython 
 
 **How would you debug a notebook that works but a script fails?** Restart and run all cells, check interpreter and dependency versions, working directory, environment variables and initialization order. Reproduce in a clean environment.
 
-## 9. Resources
+## 8. Resources
 - [Python tutorial: using the interpreter](https://docs.python.org/3/tutorial/interpreter.html)
 - [Python execution model](https://docs.python.org/3/reference/executionmodel.html)
 - [Bytecode disassembler](https://docs.python.org/3/library/dis.html)
