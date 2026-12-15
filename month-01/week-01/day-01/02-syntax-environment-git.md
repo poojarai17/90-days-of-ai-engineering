@@ -289,12 +289,3 @@ Expected: a new local commit, with no staged changes afterward if no other files
 Exercise: modify main.py and compare git diff with git diff --cached before and after staging.
 Interview: Does gitignore remove tracked secrets? No. Remove tracked files appropriately and rotate exposed credentials; history may still contain them. What is the difference between commit and push? Local snapshot versus transferring commits to a remote.
 [Git reference](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
-
-## Completion assessment
-- [ ] Explain indentation and keywords.
-- [ ] Build a CLI accepting numeric input.
-- [ ] Import a reusable function.
-- [ ] Demonstrate an isolated environment.
-- [ ] Inspect staged changes and commit without secrets.
-
-Examples are illustrative and have not been independently executed. Interview questions are representative, not verified company-specific questions.
