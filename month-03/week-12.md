@@ -43,3 +43,10 @@ Resource: https://www.atlassian.com/agile
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-84: review evidence`
+
+## Interview preparation: Product engineering
+
+- [ ] Oral questions: Explain evidence-based readiness, evaluation thresholds and technical tradeoffs.
+- [ ] Coding exercise: Conduct a timed architecture review, write acceptance criteria and demonstrate a verified fix.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://www.atlassian.com/agile

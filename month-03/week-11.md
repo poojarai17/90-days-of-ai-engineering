@@ -43,3 +43,10 @@ Resource: https://owasp.org/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-77: review threat model`
+
+## Interview preparation: Enterprise architecture
+
+- [ ] Oral questions: Explain dependency injection, interface segregation, transaction boundaries and tenant isolation.
+- [ ] Coding exercise: Implement tenant-scoped repository and test unauthorized access.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://owasp.org/

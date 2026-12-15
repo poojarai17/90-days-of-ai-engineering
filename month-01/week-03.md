@@ -43,3 +43,10 @@ Resource: https://developers.google.com/machine-learning/crash-course
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-21: evaluate a small classifier`
+
+## Interview preparation: Data and ML
+
+- [ ] Oral questions: Explain broadcasting, vectorization, missing data, leakage, precision and recall.
+- [ ] Coding exercise: Implement cosine similarity, clean a dataframe, train a classifier with scikit-learn and compare metrics.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://numpy.org/doc/stable/user/

@@ -43,3 +43,10 @@ Resource: https://modelcontextprotocol.io/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-56: review security and reliability`
+
+## Interview preparation: MCP and orchestration
+
+- [ ] Oral questions: Explain context managers, protocols, tool schema validation and shared state races.
+- [ ] Coding exercise: Implement a local tool server and test parallel calls and permission denial.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://modelcontextprotocol.io/

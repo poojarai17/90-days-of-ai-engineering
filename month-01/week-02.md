@@ -43,3 +43,10 @@ Resource: https://fastapi.tiangolo.com/tutorial/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-14: demo and review`
+
+## Interview preparation: Intermediate Python and APIs
+
+- [ ] Oral questions: Explain inheritance vs composition, ABCs, polymorphism, dataclasses, type hints, decorators, closures, args/kwargs, iterators and generators.
+- [ ] Coding exercise: Build a typed model-client interface with mock implementation, generator for records, Pydantic validation and pytest tests. Keep the LLM summarizer demo.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://docs.python.org/3/library/abc.html

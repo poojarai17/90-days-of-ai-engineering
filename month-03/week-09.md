@@ -43,3 +43,10 @@ Resource: https://cookbook.openai.com/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-63: publish evaluation report`
+
+## Interview preparation: Production testing
+
+- [ ] Oral questions: Explain fixtures, mocks, patch location, structured logging, retries and idempotency.
+- [ ] Coding exercise: Write pytest parameterized tests, mock provider errors and record latency without logging secrets.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://docs.pytest.org/en/stable/

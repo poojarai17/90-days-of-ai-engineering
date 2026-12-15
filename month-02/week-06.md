@@ -43,3 +43,10 @@ Resource: https://huggingface.co/docs/peft/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-42: evaluate quality and cost`
+
+## Interview preparation: Training and inference
+
+- [ ] Oral questions: Explain tensors, gradients, batching, GIL, CPU vs GPU and multiprocessing tradeoffs.
+- [ ] Coding exercise: Compare sequential and process-pool CPU preprocessing; train a tiny PyTorch model.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://pytorch.org/tutorials/

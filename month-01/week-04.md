@@ -43,3 +43,10 @@ Resource: https://huggingface.co/learn/llm-course
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-28: evaluate and demo`
+
+## Interview preparation: LLMs and embeddings
+
+- [ ] Oral questions: Explain tokenization, attention, context limits, embedding similarity and top-k complexity.
+- [ ] Coding exercise: Implement top-k retrieval using heapq; compare brute force and indexed retrieval.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://huggingface.co/learn/llm-course

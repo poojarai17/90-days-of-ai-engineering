@@ -9,3 +9,7 @@ Learn, build and deploy in public, from zero programming experience to applied A
 Each lesson includes practice and a suggested commit. Commit only work you actually complete and can explain. Never publish secrets or employer code. This is a learning portfolio, not evidence of senior professional experience.
 
 Track progress by checking off completed lessons in the weekly files. Use [GitHub Skills](https://skills.github.com/) and [Codespaces](https://github.com/codespaces) to get started.
+
+## Interview track
+
+[Python, coding and AI interview preparation](interview-prep/README.md) — weekly questions, exercises and mock assessments.

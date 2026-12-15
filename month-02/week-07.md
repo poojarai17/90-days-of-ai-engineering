@@ -43,3 +43,10 @@ Resource: https://huggingface.co/learn/agents-course
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-49: test failure modes`
+
+## Interview preparation: Agents and concurrency
+
+- [ ] Oral questions: Explain coroutine vs thread vs process, event loop, cancellation, semaphore and timeout.
+- [ ] Coding exercise: Use asyncio.gather with bounded concurrency, timeout and mocked tool calls; test partial failure.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://docs.python.org/3/library/asyncio.html

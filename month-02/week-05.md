@@ -43,3 +43,10 @@ Resource: https://qdrant.tech/documentation/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-35: measure retrieval quality`
+
+## Interview preparation: RAG
+
+- [ ] Oral questions: Explain chunk overlap, recall@k, reranking and retrieval failure.
+- [ ] Coding exercise: Implement chunk iterator and test retrieval on a labeled corpus.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://qdrant.tech/documentation/

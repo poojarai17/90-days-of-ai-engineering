@@ -43,3 +43,10 @@ Resource: https://docs.docker.com/get-started/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-70: deploy and review`
+
+## Interview preparation: Deployment
+
+- [ ] Oral questions: Explain dependency pinning, virtual environments, packaging, health checks and graceful shutdown.
+- [ ] Coding exercise: Create pyproject.toml, reproducible environment and CI tests; demonstrate rollback.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://packaging.python.org/

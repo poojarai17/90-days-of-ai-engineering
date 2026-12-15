@@ -43,3 +43,10 @@ Resource: https://cs50.harvard.edu/python/
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-7: test and explain every change`
+
+## Interview preparation: Python fundamentals
+
+- [ ] Oral questions: Explain identity vs equality; predict aliasing and shallow/deep copy; compare list, tuple, set and dict; explain mutable defaults.
+- [ ] Coding exercise: Implement frequency counting, deduplication preserving order, two-sum and CSV validation. Explain complexity.
+- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
+- Reference: https://docs.python.org/3/tutorial/
