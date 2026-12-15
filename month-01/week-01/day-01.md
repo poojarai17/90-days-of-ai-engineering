@@ -338,6 +338,74 @@ CPython may cache bytecode for imported modules in __pycache__ as .pyc files. Th
 ### 3.1 Indentation, comments, identifiers and keywords
 **Learning objective:** understand how Python recognizes blocks and names. Indentation is syntax, not decoration. Use four spaces per level as recommended by PEP 8 (Python's style guide); exactly four spaces is a convention, not a language requirement. Mixing tabs and spaces can cause TabError. A comment is explanatory text ignored during execution; it begins with # outside strings.
 
+#### Lexical analysis — what you need on Day 1
+
+Lexical analysis (also called tokenization) breaks source code into meaningful units called tokens. The tokenizer produces these units; the parser checks how they fit together according to Python's grammar.
+
+```python
+total = 10 + 20
+```
+
+| Source text | Meaning |
+| --- | --- |
+| `total` | Identifier: a name |
+| `=` | Assignment symbol: binds the name to a value |
+| `10`, `20` | Integer literals: values written directly in source code |
+| `+` | Addition operator: specifies an operation |
+| End of line | NEWLINE token: ends this logical statement |
+
+A literal is source notation for a value, such as `42` or `"hello"`. Delimiters, such as parentheses, commas and colons, help organize syntax.
+
+#### Logical lines and indentation
+
+A physical line is a line in the source file. A logical line is a complete line of code as recognized by Python. Parentheses allow a logical line to span multiple physical lines.
+
+```python
+total = (
+    10 + 20
+)
+print(total)
+```
+
+**Expected output:** 30
+
+Indentation marks blocks of statements. The tokenizer produces INDENT and DEDENT tokens when block indentation increases or decreases.
+
+```python
+if True:
+    print("Inside")
+print("Outside")
+```
+
+**Expected output:**
+
+```text
+Inside
+Outside
+```
+
+The colon introduces the block; indentation places the first print inside it. Returning to the original indentation ends the block.
+
+#### Comments and whitespace
+
+A comment starts with # outside a string and continues to the end of the physical line. Ordinary spaces between tokens generally do not affect meaning, but indentation at the start of a logical line can be significant.
+
+```python
+# This is a comment
+print("AI # ML")  # This is also a comment
+```
+
+**Expected output:** AI # ML
+
+The hash inside the quoted string is part of the text, not a comment.
+
+#### Common mistakes
+
+- `2count = 10`: invalid identifier syntax.
+- `if True` without a colon: SyntaxError.
+- An unindented statement immediately after `if True:`: IndentationError.
+- Inconsistent use of tabs and spaces in indentation can produce TabError.
+
 #### What is an identifier?
 An identifier is a name used to refer to something in a program, such as a variable (a name bound to a value), function, class or module. In `age = 30`, `age` is the identifier. In `token_count = 100`, `token_count` is the identifier.
 
@@ -367,7 +435,7 @@ print("token_count".isidentifier())
 **Practice:** remove the indentation and explain IndentationError. Try naming a variable class.
 
 **Interview check:** Why does Python require indentation? It uses indentation to delimit suites rather than braces. Are soft keywords always reserved? No, their meaning depends on grammatical context.
-[Reference](https://docs.python.org/3/reference/lexical_analysis.html)
+**Optional reference (not required reading):** [Python lexical analysis specification](https://docs.python.org/3/reference/lexical_analysis.html). The Day 1 essentials are covered above; defer advanced Unicode rules, detailed literal grammar and formal token specifications.
 
 ### 3.2 Input and output — built-in functions
 
