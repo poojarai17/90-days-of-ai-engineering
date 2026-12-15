@@ -8,6 +8,12 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 1: Setup, syntax and Git
 
+### Senior interview-derived learning objectives
+- [ ] Reference counting, cyclic GC, tracemalloc
+- [ ] diagnose retained objects
+- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
+
+
 ### Study checklist
 - [ ] Interpreter vs script
 - [ ] REPL
@@ -31,6 +37,12 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 - Suggested commit: `day-1: setup, syntax and git`
 
 ## Day 2: Types, objects and memory
+
+### Senior interview-derived learning objectives
+- [ ] Hash tables, collision handling, amortized complexity
+- [ ] implement LRU
+- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
+
 
 ### Study checklist
 - [ ] int
@@ -59,6 +71,11 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 3: Control flow and strings
 
+### Senior interview-derived learning objectives
+- [ ] String processing, stack/queue, sliding window
+- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
+
+
 ### Study checklist
 - [ ] if/elif/else
 - [ ] for/while
@@ -79,6 +96,11 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 - Suggested commit: `day-3: control flow and strings`
 
 ## Day 4: Collections, copying and complexity
+
+### Senior interview-derived learning objectives
+- [ ] Nested copying, hash contracts, memory profiling
+- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
+
 
 ### Study checklist
 - [ ] Lists
@@ -107,6 +129,11 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 5: Functions, scope and exceptions
 
+### Senior interview-derived learning objectives
+- [ ] Closures, mutable defaults, argument binding
+- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
+
+
 ### Study checklist
 - [ ] Parameters vs arguments
 - [ ] positional/keyword/default arguments
@@ -131,6 +158,11 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 6: Files, modules and AI-assisted review
 
+### Senior interview-derived learning objectives
+- [ ] Streaming CSV with generators and bounded memory
+- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
+
+
 ### Study checklist
 - [ ] pathlib
 - [ ] with/open
@@ -152,6 +184,11 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 - Suggested commit: `day-6: files, modules and ai-assisted review`
 
 ## Day 7: Testing, revision and mock interview
+
+### Senior interview-derived learning objectives
+- [ ] Mock: explain memory leak and implement frequency counter
+- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
+
 
 ### Study checklist
 - [ ] assert
