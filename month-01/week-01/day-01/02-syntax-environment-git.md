@@ -45,7 +45,49 @@ Interview: Why does input("...") + 1 fail? A string and integer cannot be added 
 [Reference](https://docs.python.org/3/library/functions.html)
 
 ## 3. Imports
-Objective: understand modules, namespaces and import-time execution. Python normally caches loaded modules in sys.modules within a process. Top-level module code executes on initial import.
+Objective: understand how Python organizes reusable code, keeps names separate, and loads code from other modules.
+
+### What is a module?
+A module is a unit of Python code containing definitions or statements, often stored in a .py file. For example, helper.py can contain a variable called count and a function called double. The statement `import helper` loads the module and binds the name helper in the importing code. Not all modules are Python source files; some are built into the interpreter or implemented as compiled extensions.
+
+### What is a namespace?
+A namespace is a mapping between names and the objects they refer to. Each module has its own global namespace. If helper.py and main.py both define count, their names do not conflict. After importing helper, use `helper.count` to access its count. The dot accesses an attribute of the module.
+
+### What is import-time execution?
+Top-level code is code outside function or class bodies, at the module level. On the first successful ordinary import in a running Python process, Python executes the module's top-level code. A function definition creates a function object, but its body runs only when called.
+
+For example, create helper.py:
+```python
+count = 10
+print("Loading helper")
+
+def double(x):
+    return x * 2
+```
+Create main.py in the same directory:
+```python
+import helper
+count = 20
+print(helper.count)
+print(count)
+print(helper.double(5))
+import helper
+```
+Run main.py in a fresh Python process. Expected output:
+```text
+Loading helper
+10
+20
+10
+```
+The second import normally reuses the already loaded module. Python keeps a cache (a collection of previously loaded modules) called sys.modules, available through the standard-library sys module. Explicit reloading is an exception to the usual once-per-process behavior.
+
+In production AI systems, avoid unintentionally loading large models, making network requests or connecting to databases during import. Such side effects (observable actions beyond defining names) can slow startup and make testing harder. Prefer explicit initialization when appropriate.
+
+In short: a module organizes code, a namespace organizes names, and import-time execution describes what happens when a module is loaded.
+
+### Importing a specific function
+The following separate exercise replaces the previous example files. The from-import syntax binds the selected function directly in the importing module's namespace.
 
 Create helper.py:
 ```python
