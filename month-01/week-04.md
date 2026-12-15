@@ -4,6 +4,10 @@ Resource: https://huggingface.co/learn/llm-course
 
 ## Day 22: Tokenization
 
+### Topic-specific learning resources
+- [Tokenization, BPE, vocabulary](https://huggingface.co/learn/llm-course/chapter6/5)
+- [Special tokens](https://huggingface.co/docs/transformers/main_classes/tokenizer)
+
 ### Senior interview-derived learning objectives
 - [ ] BPE, tokenization, vocabulary, special tokens
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -14,6 +18,10 @@ Resource: https://huggingface.co/learn/llm-course
 - Suggested commit: `day-22: tokenization`
 
 ## Day 23: Embeddings and similarity
+
+### Topic-specific learning resources
+- [Embeddings and similarity](https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html)
+- [Contrastive training](https://www.sbert.net/docs/sentence_transformer/loss_overview.html)
 
 ### Senior interview-derived learning objectives
 - [ ] Embedding training, cosine vs dot product, contrastive loss
@@ -26,6 +34,11 @@ Resource: https://huggingface.co/learn/llm-course
 
 ## Day 24: Attention and transformers
 
+### Topic-specific learning resources
+- [Transformer and QKV](https://jalammar.github.io/illustrated-transformer/)
+- [Attention and masking](https://arxiv.org/abs/1706.03762)
+- [BERT MLM and NSP](https://arxiv.org/abs/1810.04805)
+
 ### Senior interview-derived learning objectives
 - [ ] Self-attention, QKV, masking, positional encodings, BERT MLM/NSP
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -36,6 +49,11 @@ Resource: https://huggingface.co/learn/llm-course
 - Suggested commit: `day-24: attention and transformers`
 
 ## Day 25: Context windows and cost
+
+### Topic-specific learning resources
+- [KV cache](https://huggingface.co/docs/transformers/kv_cache)
+- [Decoding temperature and top-p](https://huggingface.co/docs/transformers/generation_strategies)
+- [Context and token costs](https://platform.openai.com/docs/guides/text)
 
 ### Senior interview-derived learning objectives
 - [ ] Transformer blocks, KV cache, context limits, decoding temperature/top-p
@@ -48,6 +66,12 @@ Resource: https://huggingface.co/learn/llm-course
 
 ## Day 26: SQL and simple JavaScript UI
 
+### Topic-specific learning resources
+- [Bi-encoder and cross-encoder](https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html)
+- [Heap top-k](https://docs.python.org/3/library/heapq.html)
+- [SQL indexes](https://www.postgresql.org/docs/current/indexes.html)
+- [JavaScript UI](https://developer.mozilla.org/en-US/docs/Learn_web_development)
+
 ### Senior interview-derived learning objectives
 - [ ] Bi-encoder vs cross-encoder, top-k heap, SQL indexes, UI
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -59,6 +83,11 @@ Resource: https://huggingface.co/learn/llm-course
 
 ## Day 27: Build semantic search application
 
+### Topic-specific learning resources
+- [Semantic search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html)
+- [Batch encoding](https://www.sbert.net/docs/package_reference/sentence_transformer/SentenceTransformer.html)
+- [Latency measurement](https://docs.python.org/3/library/time.html#time.perf_counter)
+
 ### Senior interview-derived learning objectives
 - [ ] Semantic search, batching, latency benchmark
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -69,6 +98,11 @@ Resource: https://huggingface.co/learn/llm-course
 - Suggested commit: `day-27: build semantic search application`
 
 ## Day 28: Evaluate and demo
+
+### Topic-specific learning resources
+- [Transformer review](https://huggingface.co/learn/llm-course/chapter1/4)
+- [Top-k practice](https://docs.python.org/3/library/heapq.html)
+- [Retrieval metrics](https://www.sbert.net/docs/package_reference/sentence_transformer/evaluation.html)
 
 ### Senior interview-derived learning objectives
 - [ ] Mock: explain transformer and implement top-k

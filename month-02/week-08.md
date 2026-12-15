@@ -4,6 +4,10 @@ Resource: https://modelcontextprotocol.io/
 
 ## Day 50: MCP architecture
 
+### Topic-specific learning resources
+- [MCP architecture and transports](https://modelcontextprotocol.io/docs/learn/architecture)
+- [Capabilities and protocol](https://modelcontextprotocol.io/specification/)
+
 ### Senior interview-derived learning objectives
 - [ ] MCP host/client/server, transports, capabilities
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -14,6 +18,11 @@ Resource: https://modelcontextprotocol.io/
 - Suggested commit: `day-50: mcp architecture`
 
 ## Day 51: Build local MCP server
+
+### Topic-specific learning resources
+- [MCP server tutorial](https://modelcontextprotocol.io/docs/develop/build-server)
+- [Python SDK and tools/resources/prompts](https://github.com/modelcontextprotocol/python-sdk)
+- [Schema contracts](https://json-schema.org/learn/getting-started-step-by-step)
 
 ### Senior interview-derived learning objectives
 - [ ] Tools/resources/prompts, schema contracts, local server
@@ -26,6 +35,11 @@ Resource: https://modelcontextprotocol.io/
 
 ## Day 52: Connect client and permissions
 
+### Topic-specific learning resources
+- [MCP client](https://modelcontextprotocol.io/docs/develop/build-client)
+- [Authorization](https://modelcontextprotocol.io/specification/)
+- [Untrusted outputs](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+
 ### Senior interview-derived learning objectives
 - [ ] Authentication, permissions, untrusted tool outputs
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -36,6 +50,11 @@ Resource: https://modelcontextprotocol.io/
 - Suggested commit: `day-52: connect client and permissions`
 
 ## Day 53: LangGraph state graph
+
+### Topic-specific learning resources
+- [State graphs](https://docs.langchain.com/oss/python/langgraph/graph-api)
+- [Checkpointing](https://docs.langchain.com/oss/python/langgraph/persistence)
+- [DAGs and topological sort](https://docs.python.org/3/library/graphlib.html)
 
 ### Senior interview-derived learning objectives
 - [ ] LangGraph state, checkpointing, DAGs, topological sort
@@ -48,6 +67,12 @@ Resource: https://modelcontextprotocol.io/
 
 ## Day 54: Parallel agent tasks
 
+### Topic-specific learning resources
+- [Parallel workflows](https://docs.langchain.com/oss/python/langgraph/workflows-agents)
+- [Async queues](https://docs.python.org/3/library/asyncio-queue.html)
+- [Locks and races](https://docs.python.org/3/library/asyncio-sync.html)
+- [Thread deadlocks](https://docs.python.org/3/library/concurrent.futures.html)
+
 ### Senior interview-derived learning objectives
 - [ ] Parallel agents, queues, race conditions, deadlocks
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -59,6 +84,11 @@ Resource: https://modelcontextprotocol.io/
 
 ## Day 55: Build research automation
 
+### Topic-specific learning resources
+- [Research workflow](https://docs.langchain.com/oss/python/langgraph/workflows-agents)
+- [Bounded concurrency](https://docs.python.org/3/library/asyncio-sync.html)
+- [Tracing](https://langfuse.com/docs)
+
 ### Senior interview-derived learning objectives
 - [ ] Research workflow, bounded concurrency, trace and audit
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -69,6 +99,12 @@ Resource: https://modelcontextprotocol.io/
 - Suggested commit: `day-55: build research automation`
 
 ## Day 56: Review security and reliability
+
+### Topic-specific learning resources
+- [MCP security](https://modelcontextprotocol.io/specification/)
+- [Context managers](https://docs.python.org/3/library/contextlib.html)
+- [Protocols](https://docs.python.org/3/library/typing.html)
+- [Tool server tests](https://github.com/modelcontextprotocol/python-sdk)
 
 ### Senior interview-derived learning objectives
 - [ ] Mock: design secure multi-agent workflow

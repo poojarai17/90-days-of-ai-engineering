@@ -4,6 +4,11 @@ Resource: https://huggingface.co/learn/agents-course
 
 ## Day 43: Structured tool schemas
 
+### Topic-specific learning resources
+- [Tool calling and schemas](https://platform.openai.com/docs/guides/function-calling)
+- [Validation](https://docs.pydantic.dev/latest/concepts/models/)
+- [Provider protocols](https://docs.python.org/3/library/typing.html#typing.Protocol)
+
 ### Senior interview-derived learning objectives
 - [ ] Tool schemas, validation, provider abstraction
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -14,6 +19,10 @@ Resource: https://huggingface.co/learn/agents-course
 - Suggested commit: `day-43: structured tool schemas`
 
 ## Day 44: Agent loops and state
+
+### Topic-specific learning resources
+- [Agent loops and state](https://docs.langchain.com/oss/python/langgraph/graph-api)
+- [Workflow versus agent](https://docs.langchain.com/oss/python/langgraph/workflows-agents)
 
 ### Senior interview-derived learning objectives
 - [ ] Agent state, deterministic workflows, loop limits
@@ -26,6 +35,10 @@ Resource: https://huggingface.co/learn/agents-course
 
 ## Day 45: Memory and reasoning
 
+### Topic-specific learning resources
+- [Memory and context](https://docs.langchain.com/oss/python/langgraph/add-memory)
+- [Reasoning evaluation](https://platform.openai.com/docs/guides/evaluation-best-practices)
+
 ### Senior interview-derived learning objectives
 - [ ] Memory, context compaction, reasoning evaluation
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -36,6 +49,13 @@ Resource: https://huggingface.co/learn/agents-course
 - Suggested commit: `day-45: memory and reasoning`
 
 ## Day 46: Retries and timeouts
+
+### Topic-specific learning resources
+- [GIL and threads](https://docs.python.org/3/library/threading.html)
+- [Processes](https://docs.python.org/3/library/multiprocessing.html)
+- [Async tasks and cancellation](https://docs.python.org/3/library/asyncio-task.html)
+- [Semaphores](https://docs.python.org/3/library/asyncio-sync.html)
+- [Rate limits](https://platform.openai.com/docs/guides/rate-limits)
 
 ### Senior interview-derived learning objectives
 - [ ] GIL in standard CPython, threads vs processes, asyncio, cancellation, semaphores, rate limits
@@ -48,6 +68,11 @@ Resource: https://huggingface.co/learn/agents-course
 
 ## Day 47: Human approval
 
+### Topic-specific learning resources
+- [Human approval](https://docs.langchain.com/oss/python/langgraph/interrupts)
+- [Least privilege](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [Idempotency](https://developer.mozilla.org/en-US/docs/Glossary/Idempotent)
+
 ### Senior interview-derived learning objectives
 - [ ] Human approval, least privilege, idempotency
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -59,6 +84,11 @@ Resource: https://huggingface.co/learn/agents-course
 
 ## Day 48: Build tool-using assistant
 
+### Topic-specific learning resources
+- [Concurrent calls and partial failures](https://docs.python.org/3/library/asyncio-task.html)
+- [Backoff and jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/)
+- [Tool assistant](https://platform.openai.com/docs/guides/function-calling)
+
 ### Senior interview-derived learning objectives
 - [ ] Build concurrent tool calls, backoff with jitter, partial failure
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -69,6 +99,11 @@ Resource: https://huggingface.co/learn/agents-course
 - Suggested commit: `day-48: build tool-using assistant`
 
 ## Day 49: Test failure modes
+
+### Topic-specific learning resources
+- [Bounded concurrency](https://docs.python.org/3/library/asyncio-sync.html)
+- [Timeouts and gather](https://docs.python.org/3/library/asyncio-task.html)
+- [Mock failures](https://docs.python.org/3/library/unittest.mock.html)
 
 ### Senior interview-derived learning objectives
 - [ ] Mock: schedule 1000 LLM calls under rate limits
