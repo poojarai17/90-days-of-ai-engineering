@@ -1,45 +1,45 @@
-# Week 2: Software foundations
+# Week 2: APIs and first LLM application
 
 Resource: https://fastapi.tiangolo.com/tutorial/
 
-## Day 8: Classes and objects
+## Day 8: HTTP and JSON
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating classes and objects; include normal and edge cases.
+- [ ] Build a runnable example demonstrating http and json; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-8: classes and objects`
+- Suggested commit: `day-8: http and json`
 
-## Day 9: Modules and virtual environments
+## Day 9: Python requests and environment secrets
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating modules and virtual environments; include normal and edge cases.
+- [ ] Build a runnable example demonstrating python requests and environment secrets; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-9: modules and virtual environments`
+- Suggested commit: `day-9: python requests and environment secrets`
 
-## Day 10: SQL queries
+## Day 10: LLM API and local mock
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating sql queries; include normal and edge cases.
+- [ ] Build a runnable example demonstrating llm api and local mock; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-10: sql queries`
+- Suggested commit: `day-10: llm api and local mock`
 
-## Day 11: SQL joins and schemas
+## Day 11: Prompting and structured outputs
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating sql joins and schemas; include normal and edge cases.
+- [ ] Build a runnable example demonstrating prompting and structured outputs; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-11: sql joins and schemas`
+- Suggested commit: `day-11: prompting and structured outputs`
 
-## Day 12: HTTP and REST
+## Day 12: FastAPI endpoint
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating http and rest; include normal and edge cases.
+- [ ] Build a runnable example demonstrating fastapi endpoint; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-12: http and rest`
+- Suggested commit: `day-12: fastapi endpoint`
 
-## Day 13: FastAPI repository analyzer
+## Day 13: Build a text summarizer with tests
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating fastapi repository analyzer; include normal and edge cases.
+- [ ] Build a runnable example demonstrating build a text summarizer with tests; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-13: fastapi repository analyzer`
+- Suggested commit: `day-13: build a text summarizer with tests`
 
-## Day 14: Review and demo
+## Day 14: Demo and review
 - [ ] Study the topic and write a short explanation.
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-14: review and demo`
+- Suggested commit: `day-14: demo and review`

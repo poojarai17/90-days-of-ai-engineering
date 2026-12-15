@@ -1,45 +1,45 @@
-# Week 9: AI development and evaluation
+# Week 9: Evaluation and observability
 
 Resource: https://cookbook.openai.com/
 
-## Day 57: Coding assistants
+## Day 57: Evaluation datasets
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating coding assistants; include normal and edge cases.
+- [ ] Build a runnable example demonstrating evaluation datasets; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-57: coding assistants`
+- Suggested commit: `day-57: evaluation datasets`
 
-## Day 58: Unit and integration tests
+## Day 58: Accuracy and hallucinations
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating unit and integration tests; include normal and edge cases.
+- [ ] Build a runnable example demonstrating accuracy and hallucinations; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-58: unit and integration tests`
+- Suggested commit: `day-58: accuracy and hallucinations`
 
-## Day 59: Evaluation datasets
+## Day 59: Prompt injection defenses
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating evaluation datasets; include normal and edge cases.
+- [ ] Build a runnable example demonstrating prompt injection defenses; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-59: evaluation datasets`
+- Suggested commit: `day-59: prompt injection defenses`
 
-## Day 60: Hallucination checks
+## Day 60: Tracing and latency
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating hallucination checks; include normal and edge cases.
+- [ ] Build a runnable example demonstrating tracing and latency; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-60: hallucination checks`
+- Suggested commit: `day-60: tracing and latency`
 
-## Day 61: Tracing and latency
+## Day 61: Cost budgets
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating tracing and latency; include normal and edge cases.
+- [ ] Build a runnable example demonstrating cost budgets; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-61: tracing and latency`
+- Suggested commit: `day-61: cost budgets`
 
-## Day 62: Parallel agent tasks
+## Day 62: Automated regression tests
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating parallel agent tasks; include normal and edge cases.
+- [ ] Build a runnable example demonstrating automated regression tests; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-62: parallel agent tasks`
+- Suggested commit: `day-62: automated regression tests`
 
-## Day 63: Review regression suite
+## Day 63: Publish evaluation report
 - [ ] Study the topic and write a short explanation.
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-63: review regression suite`
+- Suggested commit: `day-63: publish evaluation report`

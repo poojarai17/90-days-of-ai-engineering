@@ -1,42 +1,42 @@
-# Week 11: Enterprise architecture
+# Week 11: Enterprise architecture and security
 
 Resource: https://owasp.org/
 
-## Day 71: Microservices and JavaScript UI
+## Day 71: Microservices and REST contracts
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating microservices and javascript ui; include normal and edge cases.
+- [ ] Build a runnable example demonstrating microservices and rest contracts; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-71: microservices and javascript ui`
+- Suggested commit: `day-71: microservices and rest contracts`
 
-## Day 72: Tenant isolation
+## Day 72: Tenant isolation and SQL
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating tenant isolation; include normal and edge cases.
+- [ ] Build a runnable example demonstrating tenant isolation and sql; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-72: tenant isolation`
+- Suggested commit: `day-72: tenant isolation and sql`
 
 ## Day 73: OAuth and OIDC
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating oauth and oidc; include normal and edge cases.
+- [ ] Build a runnable example demonstrating oauth and oidc; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-73: oauth and oidc`
 
 ## Day 74: SSO and SAML
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating sso and saml; include normal and edge cases.
+- [ ] Build a runnable example demonstrating sso and saml; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
 - Suggested commit: `day-74: sso and saml`
 
-## Day 75: Security and governance
+## Day 75: Governance and audit logs
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating security and governance; include normal and edge cases.
+- [ ] Build a runnable example demonstrating governance and audit logs; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-75: security and governance`
+- Suggested commit: `day-75: governance and audit logs`
 
-## Day 76: Integration testing
+## Day 76: Integration and security tests
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating integration testing; include normal and edge cases.
+- [ ] Build a runnable example demonstrating integration and security tests; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-76: integration testing`
+- Suggested commit: `day-76: integration and security tests`
 
 ## Day 77: Review threat model
 - [ ] Study the topic and write a short explanation.

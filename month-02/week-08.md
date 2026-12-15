@@ -1,45 +1,45 @@
-# Week 8: Agents and MCP
+# Week 8: MCP and multi-agent workflows
 
 Resource: https://modelcontextprotocol.io/
 
-## Day 50: Tool calling
+## Day 50: MCP architecture
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating tool calling; include normal and edge cases.
+- [ ] Build a runnable example demonstrating mcp architecture; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-50: tool calling`
+- Suggested commit: `day-50: mcp architecture`
 
-## Day 51: Agent state
+## Day 51: Build local MCP server
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating agent state; include normal and edge cases.
+- [ ] Build a runnable example demonstrating build local mcp server; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-51: agent state`
+- Suggested commit: `day-51: build local mcp server`
 
-## Day 52: MCP clients and servers
+## Day 52: Connect client and permissions
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating mcp clients and servers; include normal and edge cases.
+- [ ] Build a runnable example demonstrating connect client and permissions; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-52: mcp clients and servers`
+- Suggested commit: `day-52: connect client and permissions`
 
-## Day 53: LangGraph workflows
+## Day 53: LangGraph state graph
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating langgraph workflows; include normal and edge cases.
+- [ ] Build a runnable example demonstrating langgraph state graph; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-53: langgraph workflows`
+- Suggested commit: `day-53: langgraph state graph`
 
-## Day 54: Multi-agent orchestration
+## Day 54: Parallel agent tasks
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating multi-agent orchestration; include normal and edge cases.
+- [ ] Build a runnable example demonstrating parallel agent tasks; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-54: multi-agent orchestration`
+- Suggested commit: `day-54: parallel agent tasks`
 
-## Day 55: Research automation
+## Day 55: Build research automation
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating research automation; include normal and edge cases.
+- [ ] Build a runnable example demonstrating build research automation; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-55: research automation`
+- Suggested commit: `day-55: build research automation`
 
-## Day 56: Review permissions
+## Day 56: Review security and reliability
 - [ ] Study the topic and write a short explanation.
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-56: review permissions`
+- Suggested commit: `day-56: review security and reliability`

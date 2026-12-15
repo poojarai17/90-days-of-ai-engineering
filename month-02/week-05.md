@@ -1,45 +1,45 @@
-# Week 5: LLMs and transformers
+# Week 5: RAG and vector databases
 
-Resource: https://huggingface.co/learn/llm-course
+Resource: https://qdrant.tech/documentation/
 
-## Day 29: Tokenization
+## Day 29: Document ingestion
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating tokenization; include normal and edge cases.
+- [ ] Build a runnable example demonstrating document ingestion; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-29: tokenization`
+- Suggested commit: `day-29: document ingestion`
 
-## Day 30: Embeddings
+## Day 30: Chunking
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating embeddings; include normal and edge cases.
+- [ ] Build a runnable example demonstrating chunking; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-30: embeddings`
+- Suggested commit: `day-30: chunking`
 
-## Day 31: Attention
+## Day 31: Vector indexes
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating attention; include normal and edge cases.
+- [ ] Build a runnable example demonstrating vector indexes; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-31: attention`
+- Suggested commit: `day-31: vector indexes`
 
-## Day 32: Transformer architecture
+## Day 32: Hybrid retrieval
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating transformer architecture; include normal and edge cases.
+- [ ] Build a runnable example demonstrating hybrid retrieval; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-32: transformer architecture`
+- Suggested commit: `day-32: hybrid retrieval`
 
-## Day 33: Prompting and structured outputs
+## Day 33: Reranking
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating prompting and structured outputs; include normal and edge cases.
+- [ ] Build a runnable example demonstrating reranking; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-33: prompting and structured outputs`
+- Suggested commit: `day-33: reranking`
 
-## Day 34: LLM API app
+## Day 34: Build cited RAG assistant
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating llm api app; include normal and edge cases.
+- [ ] Build a runnable example demonstrating build cited rag assistant; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-34: llm api app`
+- Suggested commit: `day-34: build cited rag assistant`
 
-## Day 35: Review and evaluate
+## Day 35: Measure retrieval quality
 - [ ] Study the topic and write a short explanation.
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-35: review and evaluate`
+- Suggested commit: `day-35: measure retrieval quality`

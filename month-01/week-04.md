@@ -1,45 +1,45 @@
-# Week 4: ML and neural networks
+# Week 4: LLMs and embeddings
 
-Resource: https://developers.google.com/machine-learning/crash-course
+Resource: https://huggingface.co/learn/llm-course
 
-## Day 22: Train/test splits
+## Day 22: Tokenization
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating train/test splits; include normal and edge cases.
+- [ ] Build a runnable example demonstrating tokenization; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-22: train/test splits`
+- Suggested commit: `day-22: tokenization`
 
-## Day 23: Regression
+## Day 23: Embeddings and similarity
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating regression; include normal and edge cases.
+- [ ] Build a runnable example demonstrating embeddings and similarity; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-23: regression`
+- Suggested commit: `day-23: embeddings and similarity`
 
-## Day 24: Classification
+## Day 24: Attention and transformers
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating classification; include normal and edge cases.
+- [ ] Build a runnable example demonstrating attention and transformers; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-24: classification`
+- Suggested commit: `day-24: attention and transformers`
 
-## Day 25: Metrics and leakage
+## Day 25: Context windows and cost
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating metrics and leakage; include normal and edge cases.
+- [ ] Build a runnable example demonstrating context windows and cost; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-25: metrics and leakage`
+- Suggested commit: `day-25: context windows and cost`
 
-## Day 26: Neural networks
+## Day 26: SQL and simple JavaScript UI
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating neural networks; include normal and edge cases.
+- [ ] Build a runnable example demonstrating sql and simple javascript ui; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-26: neural networks`
+- Suggested commit: `day-26: sql and simple javascript ui`
 
-## Day 27: Prediction API
+## Day 27: Build semantic search application
 - [ ] Study the topic and write a short explanation.
-- [ ] Build a small runnable example demonstrating prediction api; include normal and edge cases.
+- [ ] Build a runnable example demonstrating build semantic search application; include normal and edge cases.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-27: prediction api`
+- Suggested commit: `day-27: build semantic search application`
 
-## Day 28: Review and demo
+## Day 28: Evaluate and demo
 - [ ] Study the topic and write a short explanation.
 - [ ] Review the week's work, run tests and record gaps.
 - [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-28: review and demo`
+- Suggested commit: `day-28: evaluate and demo`

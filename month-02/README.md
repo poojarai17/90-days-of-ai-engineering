@@ -1,6 +1,6 @@
-# Month 2
+# Month 2: Advanced AI engineering
 
-- [Week 5: LLMs and transformers](week-05.md)
-- [Week 6: RAG](week-06.md)
-- [Week 7: Training and inference](week-07.md)
-- [Week 8: Agents and MCP](week-08.md)
+- [Week 5: RAG and vector databases](week-05.md)
+- [Week 6: Training, fine-tuning and inference](week-06.md)
+- [Week 7: Agents and tool calling](week-07.md)
+- [Week 8: MCP and multi-agent workflows](week-08.md)
