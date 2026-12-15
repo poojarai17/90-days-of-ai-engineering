@@ -8,9 +8,18 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 1: Setup, syntax and Git
 
+### Topic-specific learning resources
+- [Interpreter, script, REPL](https://docs.python.org/3/tutorial/interpreter.html)
+- [Indentation, comments, identifiers, keywords](https://docs.python.org/3/reference/lexical_analysis.html)
+- [print/input](https://docs.python.org/3/library/functions.html)
+- [Imports](https://docs.python.org/3/tutorial/modules.html)
+- [venv and pip](https://docs.python.org/3/tutorial/venv.html)
+- [Git status/add/commit](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
+- [gitignore](https://git-scm.com/docs/gitignore)
+- [Video: CS50P functions and variables](https://cs50.harvard.edu/python/2022/weeks/0/)
+
 ### Senior interview-derived learning objectives
-- [ ] Reference counting, cyclic GC, tracemalloc
-- [ ] diagnose retained objects
+- [ ] Explain interpreter versus script and isolated environments
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
 
 
@@ -38,9 +47,19 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 2: Types, objects and memory
 
+### Topic-specific learning resources
+- [Types, truthiness, operators, hashability](https://docs.python.org/3/library/stdtypes.html)
+- [Identity, equality, references, mutability](https://docs.python.org/3/reference/datamodel.html)
+- [Type conversion](https://docs.python.org/3/library/functions.html)
+- [Floating point](https://docs.python.org/3/tutorial/floatingpoint.html)
+- [f-strings](https://docs.python.org/3/tutorial/inputoutput.html)
+- [Reference counting](https://docs.python.org/3/library/sys.html#sys.getrefcount)
+- [Cyclic GC](https://docs.python.org/3/library/gc.html)
+- [Memory profiling and retained allocations](https://docs.python.org/3/library/tracemalloc.html)
+
 ### Senior interview-derived learning objectives
-- [ ] Hash tables, collision handling, amortized complexity
-- [ ] implement LRU
+- [ ] Reference counting, cyclic GC, tracemalloc
+- [ ] Diagnose retained objects
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
 
 
@@ -71,6 +90,15 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 3: Control flow and strings
 
+### Topic-specific learning resources
+- [Conditions, loops, range, break/continue/pass](https://docs.python.org/3/tutorial/controlflow.html)
+- [Strings, indexing, slicing, split/join/strip](https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str)
+- [enumerate and zip](https://docs.python.org/3/library/functions.html)
+- [Comprehensions, stacks and queues](https://docs.python.org/3/tutorial/datastructures.html)
+- [Sliding window practice](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+- [Video: conditionals](https://cs50.harvard.edu/python/2022/weeks/1/)
+- [Video: loops](https://cs50.harvard.edu/python/2022/weeks/2/)
+
 ### Senior interview-derived learning objectives
 - [ ] String processing, stack/queue, sliding window
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -97,8 +125,19 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 4: Collections, copying and complexity
 
+### Topic-specific learning resources
+- [Lists, tuples, sets, dictionaries, unpacking, comprehensions](https://docs.python.org/3/tutorial/datastructures.html)
+- [Sorting and key](https://docs.python.org/3/howto/sorting.html)
+- [Membership, dict.get, set operations](https://docs.python.org/3/library/stdtypes.html)
+- [Aliasing, shallow and deep copy](https://docs.python.org/3/library/copy.html)
+- [Hash contracts and tuple hashability](https://docs.python.org/3/reference/datamodel.html#object.__hash__)
+- [Hash tables and collisions](https://docs.python.org/3/faq/design.html#how-are-dictionaries-implemented-in-cpython)
+- [Complexity](https://wiki.python.org/moin/TimeComplexity)
+- [LRU cache](https://docs.python.org/3/library/functools.html#functools.lru_cache)
+
 ### Senior interview-derived learning objectives
 - [ ] Nested copying, hash contracts, memory profiling
+- [ ] Hash tables, collision handling, amortized complexity; implement LRU as a stretch exercise
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
 
 
@@ -129,6 +168,13 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 5: Functions, scope and exceptions
 
+### Topic-specific learning resources
+- [Arguments, defaults, lambda, return, docstrings](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
+- [Scope, closures, binding](https://docs.python.org/3/reference/executionmodel.html)
+- [Type hints](https://docs.python.org/3/library/typing.html)
+- [Exceptions and custom exceptions](https://docs.python.org/3/tutorial/errors.html)
+- [Video: exceptions](https://cs50.harvard.edu/python/2022/weeks/3/)
+
 ### Senior interview-derived learning objectives
 - [ ] Closures, mutable defaults, argument binding
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -158,6 +204,19 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 ## Day 6: Files, modules and AI-assisted review
 
+### Topic-specific learning resources
+- [pathlib](https://docs.python.org/3/library/pathlib.html)
+- [open, encoding, with](https://docs.python.org/3/tutorial/inputoutput.html)
+- [Context managers](https://docs.python.org/3/library/contextlib.html)
+- [CSV](https://docs.python.org/3/library/csv.html)
+- [JSON](https://docs.python.org/3/library/json.html)
+- [Modules, packages, __name__](https://docs.python.org/3/tutorial/modules.html)
+- [Environment variables](https://docs.python.org/3/library/os.html#os.environ)
+- [Logging](https://docs.python.org/3/howto/logging.html)
+- [Generators and streaming](https://docs.python.org/3/tutorial/classes.html#generators)
+- [Secret hygiene](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning)
+- [Video: file I/O](https://cs50.harvard.edu/python/2022/weeks/6/)
+
 ### Senior interview-derived learning objectives
 - [ ] Streaming CSV with generators and bounded memory
 - [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
@@ -184,6 +243,14 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 - Suggested commit: `day-6: files, modules and ai-assisted review`
 
 ## Day 7: Testing, revision and mock interview
+
+### Topic-specific learning resources
+- [assert](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement)
+- [pytest and edge cases](https://docs.pytest.org/en/stable/getting-started.html)
+- [Tracebacks](https://docs.python.org/3/tutorial/errors.html)
+- [Big-O](https://wiki.python.org/moin/TimeComplexity)
+- [Frequency counting](https://docs.python.org/3/library/collections.html#collections.Counter)
+- [Video: unit tests](https://cs50.harvard.edu/python/2022/weeks/5/)
 
 ### Senior interview-derived learning objectives
 - [ ] Mock: explain memory leak and implement frequency counter
