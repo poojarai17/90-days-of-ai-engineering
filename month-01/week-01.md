@@ -6,13 +6,8 @@
 ### Topic-specific learning resources
 - [Complete Day 1 study guide](week-01/day-01.md)
 - [Indentation, comments, identifiers, keywords](https://docs.python.org/3/reference/lexical_analysis.html)
-- [Official reference: print and input](https://docs.python.org/3/library/functions.html)
 - [Imports](https://docs.python.org/3/tutorial/modules.html)
-- [venv and pip](https://docs.python.org/3/tutorial/venv.html)
-- [Git status/add/commit](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
-- [gitignore](https://git-scm.com/docs/gitignore)
-- [Video: CS50P functions and variables](https://cs50.harvard.edu/python/2022/weeks/0/)
-
+  
 ## Day 2: Types, objects and memory
 
 ### Topic-specific learning resources
