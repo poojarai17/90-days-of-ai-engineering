@@ -749,3 +749,31 @@ git status
 
 **Interview check:** Does gitignore remove tracked secrets? No. Remove tracked files appropriately and rotate exposed credentials; history may still contain them. What is the difference between commit and push? Local snapshot versus transferring commits to a remote.
 [Git reference](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
+
+
+#### 3.5.1 Interactive Git learning resources
+
+- [Learn Git Branching](https://learngitbranching.js.org/) — recommended first. Enter Git commands and observe the commit graph change.
+- [Visualizing Git](https://git-school.github.io/visualizing-git/) — experiment with branches and commits in a visual sandbox.
+- [Pro Git](https://git-scm.com/book/en/v2) — deeper explanations of Git internals, branching and collaboration.
+
+#### 3.5.2 Advanced Git practice roadmap
+
+Use a disposable repository or simulator rather than a shared production branch.
+
+| Concept | Command to explore | What to observe |
+| --- | --- | --- |
+| Branching | `git switch -c feature` | A new branch pointing to the current commit |
+| Merge | `git merge feature` | Integration of histories; a merge commit when needed |
+| Rebase | `git rebase main` | Replay of branch commits onto main, producing new commit IDs for rewritten commits |
+| Interactive rebase | `git rebase -i HEAD~3` | Reordering, squashing or editing recent commits |
+| Cherry-pick | `git cherry-pick <commit>` | Applying a selected commit's changes |
+| Revert | `git revert <commit>` | A new commit undoing earlier changes |
+| Reset | `git reset --soft HEAD~1` | Moving the branch pointer while retaining staged changes |
+| Stash | `git stash`, `git stash pop` | Temporarily saving and restoring local changes |
+| Remote tracking | `git fetch` | Updating remote-tracking references without integrating changes |
+| Recovery | `git reflog` | Inspecting recent local reference movements |
+
+Start with branching, merge and rebase in the simulator. Some commands in this table require a real local repository; the simulators support only subsets of Git.
+
+**Interview check:** Why avoid rebasing commits that other people already depend on? Rewriting published history can disrupt collaborators. Compare merge and rebase using a diverged commit graph before moving on.
