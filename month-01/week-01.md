@@ -1,11 +1,5 @@
 # Week 1: Python fundamentals, Git and AI coding assistants
 
-Study resource: https://cs50.harvard.edu/python/
-Reference: https://docs.python.org/3/tutorial/
-Copy semantics: https://docs.python.org/3/library/copy.html
-
-Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 min notes and commit. Treat the topics as first-pass coverage, revisit difficult concepts in later weeks.
-
 ## Day 1: Setup, syntax and Git
 
 ### Topic-specific learning resources
