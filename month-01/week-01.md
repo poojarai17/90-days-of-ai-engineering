@@ -9,6 +9,7 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 ## Day 1: Setup, syntax and Git
 
 ### Topic-specific learning resources
+- [Start here: install Python and configure your editor](week-01/day-01/00-python-setup.md)
 - [Interpreter, script, REPL — complete study guide](week-01/day-01/01-interpreter-script-repl.md)
 - [Remaining Day 1 topics — syntax, imports, environments and Git study guide](week-01/day-01/02-syntax-environment-git.md)
 - [Official reference: using the Python interpreter](https://docs.python.org/3/tutorial/interpreter.html)
@@ -26,6 +27,8 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 
 
 ### Study checklist
+- [ ] Install Python and verify the interpreter version
+- [ ] Configure an editor and run hello.py
 - [ ] Interpreter vs script
 - [ ] REPL
 - [ ] indentation
