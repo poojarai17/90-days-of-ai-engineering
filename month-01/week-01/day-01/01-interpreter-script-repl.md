@@ -56,6 +56,65 @@ Expected output: Hello, AI Engineer
 
 The file is compiled before its top-level code executes. Syntax errors in that file can prevent execution entirely; runtime errors can occur after earlier statements have executed. Each ordinary command-line invocation starts a fresh process.
 
+### Command-line options and arguments
+
+A command-line argument is a value supplied when launching a program from a terminal. The shell separates the command into words (quotes group words together). Python distinguishes interpreter options from arguments passed to your program.
+
+**Execute code directly with -c**
+
+```bash
+python -c "print(2 + 3)"
+```
+
+Expected output: 5. The -c option tells Python to execute the following string as Python source code without creating a file.
+
+**Run a module with -m**
+
+A module is a unit of Python code that can be imported or, when supported, executed as a program. The standard library is the collection of modules included with Python.
+
+```bash
+python -m venv --help
+```
+
+The -m option tells Python to locate and execute the named module, venv. The --help argument asks that module to display its usage instructions. The venv module creates virtual environments, explained in Topic 2. This help command does not create one.
+
+**Pass arguments to a script**
+
+Create a file named arguments_demo.py:
+
+```python
+import sys
+print(sys.argv)
+```
+
+sys is a standard library module that exposes interpreter information. import makes the module available. sys.argv is a list (an ordered collection) of command-line arguments received by your program.
+
+Run:
+
+```bash
+python arguments_demo.py Alice 25
+```
+
+Expected output:
+
+```text
+['arguments_demo.py', 'Alice', '25']
+```
+
+The first element, sys.argv[0], is the script name as supplied here. sys.argv[1] is Alice and sys.argv[2] is 25 as a string, not an integer. List positions start at zero. Use int(sys.argv[2]) to convert the numeric string to an integer when needed. Real programs should validate that the required arguments exist before accessing them.
+
+Try passing a name with spaces:
+
+```bash
+python arguments_demo.py "Alice Smith" 25
+```
+
+Expected output: ['arguments_demo.py', 'Alice Smith', '25'].
+
+Interpreter options such as -c and -m control Python itself. Script arguments after the script name are delivered to your program. Function arguments, such as 2 and 3 in add(2, 3), are values passed to a function inside Python code. These are different mechanisms. Later, argparse can help parse and validate command-line arguments.
+
+On systems where python is unavailable, use the working py or python3 command established in Topic 0.
+
 ## 3. What is a REPL?
 REPL means Read, Evaluate, Print, Loop. It is an **interactive Python shell** that lets developers enter Python code, execute it immediately, observe results and continue entering instructions while retaining session state. No Python source file needs to be created or saved.
 
@@ -74,6 +133,8 @@ Open your terminal, type `python` (or `python3` if required), and press Enter. A
 1000
 >>> exit()
 ```
+To exit, type exit() or send end-of-file (EOF): Ctrl+Z followed by Enter on Windows, or Ctrl+D on macOS/Linux at an empty prompt. EOF indicates no further input; it need not be a literal character stored in a file.
+
 The prompts and output are illustrative; type only the expressions after the prompts. The REPL retains variables during the session and displays the representation of non-None expression results automatically. A script does not automatically print bare expression results.
 
 ## 4. Compare execution environments
