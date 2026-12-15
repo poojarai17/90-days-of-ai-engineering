@@ -1,52 +1,176 @@
-# Week 1: Python, Git and AI coding assistants
+# Week 1: Python fundamentals, Git and AI coding assistants
 
-Resource: https://cs50.harvard.edu/python/
+Study resource: https://cs50.harvard.edu/python/
+Reference: https://docs.python.org/3/tutorial/
+Copy semantics: https://docs.python.org/3/library/copy.html
 
-## Day 1: Python setup and first program
-- [ ] Study the topic and write a short explanation.
-- [ ] Build a runnable example demonstrating python setup and first program; include normal and edge cases.
-- [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-1: python setup and first program`
+Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 min notes and commit. Treat the topics as first-pass coverage, revisit difficult concepts in later weeks.
 
-## Day 2: Variables and token cost calculator
-- [ ] Study the topic and write a short explanation.
-- [ ] Build a runnable example demonstrating variables and token cost calculator; include normal and edge cases.
-- [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-2: variables and token cost calculator`
+## Day 1: Setup, syntax and Git
 
-## Day 3: Conditions and loops
-- [ ] Study the topic and write a short explanation.
-- [ ] Build a runnable example demonstrating conditions and loops; include normal and edge cases.
-- [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-3: conditions and loops`
+### Study checklist
+- [ ] Interpreter vs script
+- [ ] REPL
+- [ ] indentation
+- [ ] comments
+- [ ] identifiers
+- [ ] keywords
+- [ ] print/input
+- [ ] imports
+- [ ] venv
+- [ ] pip
+- [ ] git status/add/commit
+- [ ] .gitignore
 
-## Day 4: Lists and dictionaries
-- [ ] Study the topic and write a short explanation.
-- [ ] Build a runnable example demonstrating lists and dictionaries; include normal and edge cases.
-- [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-4: lists and dictionaries`
+### Practical exercise
+- [ ] Create a profile CLI; run from terminal and commit.
 
-## Day 5: Functions and exceptions
-- [ ] Study the topic and write a short explanation.
-- [ ] Build a runnable example demonstrating functions and exceptions; include normal and edge cases.
-- [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-5: functions and exceptions`
+### Interview questions
+- [ ] Why does indentation matter? What is a virtual environment?
+- [ ] Explain one trade-off and record mistakes.
+- Suggested commit: `day-1: setup, syntax and git`
 
-## Day 6: Use Codex or Claude Code to review a CSV analyzer
-- [ ] Study the topic and write a short explanation.
-- [ ] Build a runnable example demonstrating use codex or claude code to review a csv analyzer; include normal and edge cases.
-- [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-6: use codex or claude code to review a csv analyzer`
+## Day 2: Types, objects and memory
 
-## Day 7: Test and explain every change
-- [ ] Study the topic and write a short explanation.
-- [ ] Review the week's work, run tests and record gaps.
-- [ ] Explain one trade-off or limitation in your own words.
-- Suggested commit: `day-7: test and explain every change`
+### Study checklist
+- [ ] int
+- [ ] float
+- [ ] bool
+- [ ] str
+- [ ] None
+- [ ] dynamic typing
+- [ ] type conversion
+- [ ] truthiness
+- [ ] arithmetic/comparison/logical operators
+- [ ] identity vs equality
+- [ ] references
+- [ ] mutable vs immutable objects
+- [ ] hashability
+- [ ] floating point
+- [ ] f-strings
 
-## Interview preparation: Python fundamentals
+### Practical exercise
+- [ ] Build token cost calculator with hypothetical rates; compare is and == and demonstrate aliasing.
 
-- [ ] Oral questions: Explain identity vs equality; predict aliasing and shallow/deep copy; compare list, tuple, set and dict; explain mutable defaults.
-- [ ] Coding exercise: Implement frequency counting, deduplication preserving order, two-sum and CSV validation. Explain complexity.
-- [ ] Weekly mock: 15 minutes oral questions, 30 minutes independent coding, 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20 before moving on.
-- Reference: https://docs.python.org/3/tutorial/
+### Interview questions
+- [ ] Why is a list unhashable? Why is 0.1 + 0.2 not exactly 0.3?
+- [ ] Explain one trade-off and record mistakes.
+- Suggested commit: `day-2: types, objects and memory`
+
+## Day 3: Control flow and strings
+
+### Study checklist
+- [ ] if/elif/else
+- [ ] for/while
+- [ ] range
+- [ ] break/continue/pass
+- [ ] enumerate
+- [ ] zip
+- [ ] string indexing/slicing
+- [ ] split/join/strip
+- [ ] comprehensions
+
+### Practical exercise
+- [ ] Validate records and count words; handle empty input.
+
+### Interview questions
+- [ ] What is the difference between break and continue? Explain slicing and negative indices.
+- [ ] Explain one trade-off and record mistakes.
+- Suggested commit: `day-3: control flow and strings`
+
+## Day 4: Collections, copying and complexity
+
+### Study checklist
+- [ ] Lists
+- [ ] tuples
+- [ ] sets
+- [ ] dictionaries; indexing
+- [ ] unpacking
+- [ ] nested collections
+- [ ] sorting with key
+- [ ] membership
+- [ ] dict.get
+- [ ] set operations
+- [ ] list/dict/set comprehensions
+- [ ] aliasing
+- [ ] shallow copy via copy.copy and deep copy via copy.deepcopy
+- [ ] hashability of tuple elements
+- [ ] average-case lookup complexity
+
+### Practical exercise
+- [ ] Implement deduplication, two-sum and nested copy experiments; predict outputs before running.
+
+### Interview questions
+- [ ] When does a shallow copy share nested objects? Can a tuple contain a mutable list?
+- [ ] Explain one trade-off and record mistakes.
+- Suggested commit: `day-4: collections, copying and complexity`
+
+## Day 5: Functions, scope and exceptions
+
+### Study checklist
+- [ ] Parameters vs arguments
+- [ ] positional/keyword/default arguments
+- [ ] *args/**kwargs
+- [ ] return
+- [ ] LEGB scope
+- [ ] lambda
+- [ ] mutable default pitfall
+- [ ] type hints
+- [ ] docstrings
+- [ ] try/except/else/finally
+- [ ] raise
+- [ ] custom exceptions
+
+### Practical exercise
+- [ ] Write typed validation functions and test invalid inputs.
+
+### Interview questions
+- [ ] Why is a mutable default dangerous? When does finally run?
+- [ ] Explain one trade-off and record mistakes.
+- Suggested commit: `day-5: functions, scope and exceptions`
+
+## Day 6: Files, modules and AI-assisted review
+
+### Study checklist
+- [ ] pathlib
+- [ ] with/open
+- [ ] context manager basics
+- [ ] CSV/JSON
+- [ ] encoding
+- [ ] modules/packages
+- [ ] __name__ guard
+- [ ] environment variables
+- [ ] basic logging
+- [ ] AI code review and secret hygiene
+
+### Practical exercise
+- [ ] Build CSV quality analyzer; review with Codex or Claude Code after independent attempt; inspect diff.
+
+### Interview questions
+- [ ] Why use with? What is the difference between JSON and a Python dict?
+- [ ] Explain one trade-off and record mistakes.
+- Suggested commit: `day-6: files, modules and ai-assisted review`
+
+## Day 7: Testing, revision and mock interview
+
+### Study checklist
+- [ ] assert
+- [ ] pytest basics
+- [ ] normal/edge/error cases
+- [ ] debugging tracebacks
+- [ ] Big-O basics
+- [ ] review all concepts
+
+### Practical exercise
+- [ ] Run tests, solve one unseen collection problem independently, explain code and commit documentation.
+
+### Interview questions
+- [ ] Predict nested-copy output; explain list vs tuple vs set vs dict; discuss time/space complexity.
+- [ ] Explain one trade-off and record mistakes.
+- Suggested commit: `day-7: testing, revision and mock interview`
+
+## Weekly mock
+15 minutes oral, 30 minutes independent coding (frequency counting or two-sum), 15 minutes review. Score correctness, complexity, testing and explanation out of 5 each; target 16/20. Revisit gaps before proceeding.
+
+## Next topics
+Week 2: OOP, decorators, iterators, generators, closures, Pydantic and API clients. Later weeks: concurrency, GIL, async, packaging, mocking and production patterns.
