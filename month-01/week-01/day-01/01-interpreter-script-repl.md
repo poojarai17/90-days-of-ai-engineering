@@ -134,21 +134,3 @@ CPython may cache bytecode for imported modules in __pycache__ as .pyc files. Th
 **Why can notebooks be unreliable for production?** Hidden state, out-of-order execution and undocumented dependencies can undermine reproducibility. Use clean runs, pinned dependencies, modules and tests.
 
 **How would you debug a notebook that works but a script fails?** Restart and run all cells, check interpreter and dependency versions, working directory, environment variables and initialization order. Reproduce in a clean environment.
-
-## 8. Resources
-- [Python tutorial: using the interpreter](https://docs.python.org/3/tutorial/interpreter.html)
-- [Python execution model](https://docs.python.org/3/reference/executionmodel.html)
-- [Bytecode disassembler](https://docs.python.org/3/library/dis.html)
-- [Compiled Python files](https://docs.python.org/3/tutorial/modules.html#compiled-python-files)
-- [Interactive display hook](https://docs.python.org/3/library/sys.html#sys.displayhook)
-- [CS50P lecture 0](https://cs50.harvard.edu/python/2022/weeks/0/)
-- [Jupyter Notebook documentation](https://jupyter-notebook.readthedocs.io/en/stable/)
-
-## Completion checklist
-- [ ] Explain the execution lifecycle without notes.
-- [ ] Demonstrate REPL versus script output and state.
-- [ ] Explain bytecode and the limits of .pyc caching.
-- [ ] Explain notebook reproducibility risks.
-- [ ] Commit your exercise files and notes.
-
-Suggested commit: `day-1: demonstrate Python execution environments`
