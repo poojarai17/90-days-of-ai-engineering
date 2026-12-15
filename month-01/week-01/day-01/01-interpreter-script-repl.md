@@ -42,19 +42,6 @@ print(add(10, 20))  # 30
 
 Conceptually, the engine loads a and b onto the operand stack, performs addition using Python's object/type rules, and returns the result. Exact bytecode instructions depend on the CPython version. The next section on inspecting bytecode explains how to view these instructions using Python's standard library.
 
-Interview takeaway: Python is a language, CPython is an implementation, and PVM refers to its bytecode execution machinery. Compiling and interpreting are not mutually exclusive.
-
-Further reading: [CPython interpreter internals](https://devguide.python.org/internals/interpreter/).
-
-Python is therefore both compiled and interpreted in the usual CPython execution model. Bytecode is not generally native machine code. Other implementations can use different execution strategies.
-
-Check your installation:
-```bash
-python --version
-python -c "import platform; print(platform.python_implementation())"
-```
-Use python3 instead if your system requires it.
-
 ## 2. What is a script?
 A script is a file of Python source code. Create main.py:
 ```python
