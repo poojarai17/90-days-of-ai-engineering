@@ -4,15 +4,14 @@
 
 ## Day 1: Setup, syntax and Git
 
-- [Input/output: print and input](week-01/built-in-functions.md)
-
 ### Topic-specific learning resources
 - [Start here: install Python and configure your editor](week-01/day-01/00-python-setup.md)
 - [Interpreter, script, REPL — complete study guide](week-01/day-01/01-interpreter-script-repl.md)
 - [Remaining Day 1 topics — syntax, imports, environments and Git study guide](week-01/day-01/02-syntax-environment-git.md)
 - [Official reference: using the Python interpreter](https://docs.python.org/3/tutorial/interpreter.html)
 - [Indentation, comments, identifiers, keywords](https://docs.python.org/3/reference/lexical_analysis.html)
-- [print/input](https://docs.python.org/3/library/functions.html)
+- [Print and input — built-in functions study guide](week-01/built-in-functions.md#day-1--input-and-output)
+- [Official reference: print and input](https://docs.python.org/3/library/functions.html)
 - [Imports](https://docs.python.org/3/tutorial/modules.html)
 - [venv and pip](https://docs.python.org/3/tutorial/venv.html)
 - [Git status/add/commit](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
@@ -21,9 +20,8 @@
 
 ## Day 2: Types, objects and memory
 
-- [Types, conversion, identity and numeric helpers](week-01/built-in-functions.md)
-
 ### Topic-specific learning resources
+- [Types, conversion, identity and numeric helpers](week-01/built-in-functions.md#day-2--types-and-numbers)
 - [Types, truthiness, operators, hashability](https://docs.python.org/3/library/stdtypes.html)
 - [Identity, equality, references, mutability](https://docs.python.org/3/reference/datamodel.html)
 - [Type conversion](https://docs.python.org/3/library/functions.html)
@@ -66,9 +64,8 @@
 
 ## Day 3: Control flow and strings
 
-- [Iteration: range, enumerate and zip](week-01/built-in-functions.md)
-
 ### Topic-specific learning resources
+- [Iteration: range, enumerate and zip](week-01/built-in-functions.md#day-3--iteration)
 - [Conditions, loops, range, break/continue/pass](https://docs.python.org/3/tutorial/controlflow.html)
 - [Strings, indexing, slicing, split/join/strip](https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str)
 - [enumerate and zip](https://docs.python.org/3/library/functions.html)
@@ -103,9 +100,8 @@
 
 ## Day 4: Collections, copying and complexity
 
-- [Collections, aggregation, sorting and truth tests](week-01/built-in-functions.md)
-
 ### Topic-specific learning resources
+- [Collections, aggregation, sorting and truth tests](week-01/built-in-functions.md#day-4--collections-and-aggregation)
 - [Lists, tuples, sets, dictionaries, unpacking, comprehensions](https://docs.python.org/3/tutorial/datastructures.html)
 - [Sorting and key](https://docs.python.org/3/howto/sorting.html)
 - [Membership, dict.get, set operations](https://docs.python.org/3/library/stdtypes.html)
@@ -148,9 +144,8 @@
 
 ## Day 5: Functions, scope and exceptions
 
-- [Inspection: dir and help](week-01/built-in-functions.md)
-
 ### Topic-specific learning resources
+- [Inspection: dir and help](week-01/built-in-functions.md#day-5--inspection)
 - [Arguments, defaults, lambda, return, docstrings](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
 - [Scope, closures, binding](https://docs.python.org/3/reference/executionmodel.html)
 - [Type hints](https://docs.python.org/3/library/typing.html)
@@ -226,9 +221,8 @@
 
 ## Day 7: Testing, revision and mock interview
 
-- [Revise all built-ins](week-01/built-in-functions.md)
-
 ### Topic-specific learning resources
+- [Revise all built-ins](week-01/built-in-functions.md#day-7-revision)
 - [assert](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement)
 - [pytest and edge cases](https://docs.pytest.org/en/stable/getting-started.html)
 - [Tracebacks](https://docs.python.org/3/tutorial/errors.html)
