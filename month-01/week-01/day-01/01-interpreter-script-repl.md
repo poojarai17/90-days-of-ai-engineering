@@ -11,13 +11,60 @@ Estimated study time: 35–45 minutes. Examples assume Python 3 and CPython unle
 ## 1. What is the interpreter?
 Python is a language; CPython is its standard and widely used implementation. The interpreter is the runtime that executes Python code. In CPython, source code is parsed and compiled to a code object containing bytecode, which the evaluation machinery executes.
 
-```mermaid
-flowchart TD
- A[Python source] --> B[Parsing and syntax tree]
- B --> C[Compilation to bytecode]
- C --> D[CPython evaluation machinery]
- D --> E[Output or runtime exception]
+The execution flow (vertical, plain text for reliable rendering):
+
+```text
+Python source (.py)
+        |
+        v
+Tokenizer and parser
+        |
+        v
+Abstract syntax tree (AST)
+        |
+        v
+Compiler
+        |
+        v
+Code object (bytecode)
+        |
+        v
+PVM / evaluation engine
+        |
+        v
+Result or exception
 ```
+
+### What is the Python Virtual Machine (PVM)?
+
+PVM is a conceptual name for the bytecode execution machinery inside CPython, not a separate application or an independently standardized VM. CPython's evaluation engine executes instructions in code objects using execution frames and an operand stack. Frames track local variables, execution position and other execution state. The wider runtime supplies object operations, memory management and exception handling.
+
+For example:
+
+```python
+def add(a, b):
+    return a + b
+
+print(add(10, 20))  # 30
+```
+
+Conceptually, the engine loads a and b onto the operand stack, performs addition using Python's object/type rules, and returns the result. Exact bytecode instructions depend on the CPython version. Use dis.dis(add) to inspect them.
+
+### Python versus Java
+
+| Concept | Python | Java |
+|---|---|---|
+| Language | Python | Java |
+| Implementation | CPython | OpenJDK (rough analogy) |
+| Compiler | CPython compiler | javac |
+| Bytecode | Python bytecode | JVM bytecode |
+| Execution | CPython evaluation engine | JVM execution engine (e.g. HotSpot) |
+
+Java commonly compiles to .class files before execution. CPython commonly compiles automatically during execution startup or import. HotSpot uses interpretation and JIT compilation; traditional CPython primarily interprets bytecode, with optional JIT capabilities in some newer builds.
+
+Interview takeaway: Python is a language, CPython is an implementation, and PVM refers to its bytecode execution machinery. Compiling and interpreting are not mutually exclusive.
+
+Further reading: [CPython interpreter internals](https://devguide.python.org/internals/interpreter/).
 
 Python is therefore both compiled and interpreted in the usual CPython execution model. Bytecode is not generally native machine code. Other implementations can use different execution strategies.
 
