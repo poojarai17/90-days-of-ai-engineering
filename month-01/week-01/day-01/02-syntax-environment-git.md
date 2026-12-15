@@ -176,27 +176,6 @@ pip is Python's package installer. It downloads and installs packages and their 
 
 A virtual environment determines which project environment is used; pip installs packages into the environment associated with the interpreter used to run it. Activation changes the terminal's PATH so that the virtual environment's Python is selected by default. Activation is convenient but not mandatory.
 
-### Example: two projects with different dependencies
-Using Python 3.12 or 3.13 for general coursework is reasonable, but use Python 3.12 for this particular example because NumPy 1.26.4 does not support Python 3.13.
-
-In Project A's directory, run:
-```bash
-python -m venv .venv
-```
-Activate it using the platform-specific commands below, then run:
-```bash
-python -m pip install numpy==1.26.4
-python -m pip show numpy
-deactivate
-```
-In Project B's separate directory, create and activate another .venv, then run:
-```bash
-python -m pip install numpy==2.2.6
-python -m pip show numpy
-deactivate
-```
-Expected: Project A reports version 1.26.4 and Project B reports 2.2.6. The double equals pins an exact package version. These installation examples require internet access and compatible packages; they have not been independently executed.
-
 ### Understanding the commands
 #### Breaking down `python -m venv .venv`
 
@@ -211,7 +190,7 @@ The first venv is a module name; the second, .venv, is a directory name. You can
 
 The command creates a directory containing a Python executable (which may be a link to an existing installation), configuration files, a location for installed packages and activation scripts.
 
-**Creating is not activating.** This command creates the environment but does not change which interpreter your terminal uses. Activation is a separate step using the platform-specific commands below.
+**Creating is not activating.** This command creates the environment but does not change which interpreter your terminal uses. Activation is a separate step using the platform-specific commands in the next setup section.
 
 #### Other commands
 - `python -m pip install numpy`: runs pip using the selected interpreter and installs NumPy.
@@ -231,6 +210,7 @@ python -m venv .venv
 ### Activate the environment (each new terminal session)
 
 **Windows PowerShell:**
+The command below runs the automatically generated Activate.ps1 PowerShell script inside the Scripts folder of .venv. The initial .\\ means the current directory.
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
@@ -263,6 +243,27 @@ Closing the terminal or shutting down the laptop does not delete .venv or its in
 4. Run your Python program. Do not recreate the environment or reinstall packages unless necessary.
 
 Run `deactivate` when finished to restore the previous PATH. This does not delete packages or the environment. An editor may activate the selected environment automatically.
+
+### Example: two projects with different dependencies
+Using Python 3.12 or 3.13 for general coursework is reasonable, but use Python 3.12 for this particular example because NumPy 1.26.4 does not support Python 3.13.
+
+In Project A's directory, run:
+```bash
+python -m venv .venv
+```
+Activate it using the command for your shell from the preceding section, then run:
+```bash
+python -m pip install numpy==1.26.4
+python -m pip show numpy
+deactivate
+```
+In Project B's separate directory, create and activate another .venv, then run:
+```bash
+python -m pip install numpy==2.2.6
+python -m pip show numpy
+deactivate
+```
+Expected: Project A reports version 1.26.4 and Project B reports 2.2.6. The double equals pins an exact package version. These installation examples require internet access and compatible packages; they have not been independently executed.
 
 Exercise: create a second environment and compare interpreter paths. Never commit .venv.
 Interview: Why python -m pip? It selects pip using the chosen Python interpreter. Is venv a security sandbox? No; it isolates Python dependencies, not OS permissions.
