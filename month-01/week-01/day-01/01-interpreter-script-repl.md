@@ -70,7 +70,15 @@ Expected output: Hello, AI Engineer
 The file is compiled before its top-level code executes. Syntax errors in that file can prevent execution entirely; runtime errors can occur after earlier statements have executed. Each ordinary command-line invocation starts a fresh process.
 
 ## 3. What is a REPL?
-REPL means Read, Evaluate, Print, Loop. Start it with python and enter:
+REPL means Read, Evaluate, Print, Loop. It is an **interactive Python shell** that lets developers enter Python code, execute it immediately, observe results and continue entering instructions while retaining session state. No Python source file needs to be created or saved.
+
+The terminal is the application through which you access the shell; the REPL is the interactive execution environment itself.
+
+In everyday development, use the REPL to test small pieces of logic, explore library functions, experiment with strings or JSON, and quickly inspect NumPy or Pandas behavior. Use scripts for saved, repeatable programs.
+
+The cycle is: read an instruction, evaluate it (compile and execute), display its non-None expression result, and wait for the next instruction.
+
+Open your terminal, type `python` (or `python3` if required), and press Enter. At the interactive prompt, try:
 ```python
 >>> tokens = 1000
 >>> tokens * 2
