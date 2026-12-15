@@ -15,35 +15,6 @@
 - [gitignore](https://git-scm.com/docs/gitignore)
 - [Video: CS50P functions and variables](https://cs50.harvard.edu/python/2022/weeks/0/)
 
-### Senior interview-derived learning objectives
-- [ ] Explain interpreter versus script and isolated environments
-- [ ] Explain the underlying mechanism, tradeoffs and a failure case; implement or demonstrate the relevant concept independently.
-
-
-### Study checklist
-- [ ] Install Python and verify the interpreter version
-- [ ] Configure an editor and run hello.py
-- [ ] Interpreter vs script
-- [ ] REPL
-- [ ] indentation
-- [ ] comments
-- [ ] identifiers
-- [ ] keywords
-- [ ] print/input
-- [ ] imports
-- [ ] venv
-- [ ] pip
-- [ ] git status/add/commit
-- [ ] .gitignore
-
-### Practical exercise
-- [ ] Create a profile CLI; run from terminal and commit.
-
-### Interview questions
-- [ ] Why does indentation matter? What is a virtual environment?
-- [ ] Explain one trade-off and record mistakes.
-- Suggested commit: `day-1: setup, syntax and git`
-
 ## Day 2: Types, objects and memory
 
 ### Topic-specific learning resources
