@@ -357,7 +357,12 @@ print("token_count".isidentifier())
 Built-ins are available without importing a module. A function performs an operation when called. Arguments are values passed to it; parameters are the named inputs it accepts.
 
 #### 3.2.1 print()
-`print(*objects, sep=' ', end='\n', file=None, flush=False)` writes text and returns None. The star indicates any number of positional objects.
+
+The built-in function `print()` displays values, normally in your terminal. A function is a reusable operation; an argument is a value supplied to it.
+
+##### A. Values to print (objects)
+
+An object is a Python value with a type, such as a string or an integer. You can pass zero, one or multiple values to print. Python converts them to text for display.
 
 ```python
 name = "Alice"
@@ -368,12 +373,114 @@ print("Hello", name)
 print("Hello " + name)
 print(f"Hello, {name}")
 ```
-**Expected output:** Hello, Alice, 30, Hello Alice, Hello Alice, Hello, Alice on separate lines. The plus joins strings; an f-string starts with f and evaluates expressions inside braces.
 
-- sep: separator between objects (default space). `print("AI", "ML", sep="/")` displays AI/ML.
-- end: text after the last object (default newline). `print("A", end=""); print("B")` displays AB on one line.
-- file: writable text stream, normally standard output (the terminal in these examples). File writing is covered on Day 6.
-- flush: requests immediate delivery of buffered output. `print("Working", flush=True)` is useful for progress messages.
+**Expected output:**
+
+```text
+Hello
+Alice
+30
+Hello Alice
+Hello Alice
+Hello, Alice
+```
+
+The plus joins strings; an f-string starts with f and evaluates expressions inside braces. A call to `print()` with no arguments prints a blank line.
+
+##### B. sep — separator between values
+
+A separator is text inserted between successive values. The default is one space. A keyword argument is an argument supplied by name, such as `sep="/"`.
+
+```python
+print("AI", "ML")
+print("AI", "ML", sep="/")
+print("AI", "ML", sep="")
+```
+
+**Expected output:**
+
+```text
+AI ML
+AI/ML
+AIML
+```
+
+Use sep to control how multiple values are joined for display.
+
+##### C. end — text after the last value
+
+By default print adds a newline, represented by the escape sequence `\n`, which moves output to the next line. An empty string contains no characters.
+
+```python
+print("A", end="")
+print("B")
+print("C", end="!")
+print("D")
+```
+
+**Expected output:**
+
+```text
+AB
+C!D
+```
+
+Use end when several print calls should produce output on the same line.
+
+##### D. file — output destination
+
+Standard output is the normal destination for program output, usually your terminal. A writable text stream is an object that accepts text through a write operation. The special Python value `None` represents the absence of a value; passing `file=None` selects standard output.
+
+```python
+print("Hello", file=None)
+```
+
+**Expected output:** Hello in the terminal.
+
+You can also redirect output to a file:
+
+```python
+with open("output.txt", "w", encoding="utf-8") as destination:
+    print("Hello", file=destination)
+```
+
+**Expected result:** output.txt contains Hello followed by a newline, rather than displaying Hello in the terminal. Here open opens a file, w selects write mode (overwriting existing contents), encoding specifies how text is stored, and with closes the file automatically. File handling is covered fully on Day 6.
+
+##### E. flush — control buffering
+
+A buffer is temporary storage for output before it is sent to its destination. Flushing requests that pending output be written immediately. True and False are Python's Boolean values.
+
+```python
+print("Working...", flush=True)
+```
+
+**Expected output:** Working... is sent to the output stream immediately, rather than waiting for its buffer to fill. This is useful for progress messages, especially when output is redirected. The default is False; terminals may already flush on a newline.
+
+##### F. Complete function signature
+
+Now that the individual arguments are familiar, here is the documented signature:
+
+```python
+print(*objects, sep=' ', end='\n', file=None, flush=False)
+```
+
+- A signature describes the arguments a function accepts.
+- The asterisk in *objects means any number of positional arguments (values supplied without an argument name).
+- sep, end, file and flush are keyword-only arguments: supply them by name.
+- Values after the equals signs are defaults, used when the corresponding argument is omitted.
+- print returns None: it displays text as a side effect rather than returning that text to the caller.
+
+```python
+result = print("Hello")
+print(result)
+```
+
+**Expected output:**
+
+```text
+Hello
+None
+```
 
 #### 3.2.2 input()
 `input(prompt='')` displays an optional prompt, reads a line and returns text without the trailing newline.
