@@ -198,7 +198,22 @@ deactivate
 Expected: Project A reports version 1.26.4 and Project B reports 2.2.6. The double equals pins an exact package version. These installation examples require internet access and compatible packages; they have not been independently executed.
 
 ### Understanding the commands
-- `python -m venv .venv`: the -m option runs a module as a program; venv is the standard-library module that creates virtual environments. .venv is the chosen directory name.
+#### Breaking down `python -m venv .venv`
+
+| Part | Meaning |
+| --- | --- |
+| `python` | Starts the Python interpreter. |
+| `-m` | Tells Python to execute a module as a program. |
+| `venv` | The standard-library module that creates virtual environments. |
+| `.venv` | The destination directory where the environment is created. |
+
+The first venv is a module name; the second, .venv, is a directory name. You can choose another name, for example `python -m venv myenv`. The name .venv is a common convention.
+
+The command creates a directory containing a Python executable (which may be a link to an existing installation), configuration files, a location for installed packages and activation scripts.
+
+**Creating is not activating.** This command creates the environment but does not change which interpreter your terminal uses. Activation is a separate step using the platform-specific commands below.
+
+#### Other commands
 - `python -m pip install numpy`: runs pip using the selected interpreter and installs NumPy.
 - `python -m pip freeze`: lists installed distributions in a format commonly used to record dependency versions.
 - `deactivate`: restores the terminal's previous PATH after activation.
