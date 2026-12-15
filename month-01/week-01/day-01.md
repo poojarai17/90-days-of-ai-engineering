@@ -27,14 +27,6 @@
 
 ## 1. Python installation and project setup
 
-**In this section**
-
-- [1.1 Install Python](#11-install-python)
-- [1.2 Verify installation](#12-verify-installation)
-- [1.3 Set up an editor](#13-set-up-an-editor)
-- [1.4 Create your first Python project](#14-create-your-first-python-project)
-- [1.5 Prepare two separate projects for the virtual environment exercise](#15-prepare-two-separate-projects-for-the-virtual-environment-exercise)
-
 
 ### 1.1 Install Python
 Use CPython 3.12 or 3.13 as a conservative starting point for this course; later AI libraries may have their own version requirements.
@@ -139,16 +131,6 @@ These are independent projects. Later, in the Virtual environments and pip secti
 ---
 
 ## 2. Interpreter, scripts and REPL
-
-**In this section**
-
-- [2.1 What is the interpreter?](#21-what-is-the-interpreter)
-- [2.2 What is a script?](#22-what-is-a-script)
-- [2.3 What is a REPL?](#23-what-is-a-repl)
-- [2.4 Compare execution environments](#24-compare-execution-environments)
-- [2.5 Inspect bytecode](#25-inspect-bytecode)
-- [2.6 Hands-on exercise](#26-hands-on-exercise)
-- [2.7 Interview questions and model answers](#27-interview-questions-and-model-answers)
 
 
 ### 2.1 What is the interpreter?
@@ -351,14 +333,6 @@ CPython may cache bytecode for imported modules in __pycache__ as .pyc files. Th
 ---
 
 ## 3. Syntax, environments and Git
-
-**In this section**
-
-- [3.1 Indentation, comments, identifiers and keywords](#31-indentation-comments-identifiers-and-keywords)
-- [3.2 Input and output — built-in functions](#32-input-and-output--built-in-functions)
-- [3.3 Imports](#33-imports)
-- [3.4 Virtual environments and pip](#34-virtual-environments-and-pip)
-- [3.5 Git and gitignore](#35-git-and-gitignore)
 
 
 ### 3.1 Indentation, comments, identifiers and keywords
