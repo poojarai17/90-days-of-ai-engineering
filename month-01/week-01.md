@@ -1,6 +1,10 @@
 # Week 1: Python fundamentals, Git and AI coding assistants
 
+[Essential Python built-ins — staged study and revision guide](week-01/built-in-functions.md)
+
 ## Day 1: Setup, syntax and Git
+
+- [Input/output: print and input](week-01/built-in-functions.md)
 
 ### Topic-specific learning resources
 - [Start here: install Python and configure your editor](week-01/day-01/00-python-setup.md)
@@ -16,6 +20,8 @@
 - [Video: CS50P functions and variables](https://cs50.harvard.edu/python/2022/weeks/0/)
 
 ## Day 2: Types, objects and memory
+
+- [Types, conversion, identity and numeric helpers](week-01/built-in-functions.md)
 
 ### Topic-specific learning resources
 - [Types, truthiness, operators, hashability](https://docs.python.org/3/library/stdtypes.html)
@@ -60,6 +66,8 @@
 
 ## Day 3: Control flow and strings
 
+- [Iteration: range, enumerate and zip](week-01/built-in-functions.md)
+
 ### Topic-specific learning resources
 - [Conditions, loops, range, break/continue/pass](https://docs.python.org/3/tutorial/controlflow.html)
 - [Strings, indexing, slicing, split/join/strip](https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str)
@@ -94,6 +102,8 @@
 - Suggested commit: `day-3: control flow and strings`
 
 ## Day 4: Collections, copying and complexity
+
+- [Collections, aggregation, sorting and truth tests](week-01/built-in-functions.md)
 
 ### Topic-specific learning resources
 - [Lists, tuples, sets, dictionaries, unpacking, comprehensions](https://docs.python.org/3/tutorial/datastructures.html)
@@ -137,6 +147,8 @@
 - Suggested commit: `day-4: collections, copying and complexity`
 
 ## Day 5: Functions, scope and exceptions
+
+- [Inspection: dir and help](week-01/built-in-functions.md)
 
 ### Topic-specific learning resources
 - [Arguments, defaults, lambda, return, docstrings](https://docs.python.org/3/tutorial/controlflow.html#defining-functions)
@@ -213,6 +225,8 @@
 - Suggested commit: `day-6: files, modules and ai-assisted review`
 
 ## Day 7: Testing, revision and mock interview
+
+- [Revise all built-ins](week-01/built-in-functions.md)
 
 ### Topic-specific learning resources
 - [assert](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement)
