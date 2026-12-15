@@ -6,7 +6,6 @@
 ### Topic-specific learning resources
 - [Complete Day 1 study guide](week-01/day-01.md)
 - [Official reference: using the Python interpreter](https://docs.python.org/3/tutorial/interpreter.html)
-- [Indentation, comments, identifiers, keywords](https://docs.python.org/3/reference/lexical_analysis.html)
 - [Official reference: print and input](https://docs.python.org/3/library/functions.html)
 - [Imports](https://docs.python.org/3/tutorial/modules.html)
 - [venv and pip](https://docs.python.org/3/tutorial/venv.html)
