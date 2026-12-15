@@ -162,6 +162,51 @@ Interview: What causes circular import failures? Modules may access names in par
 ## 4. Virtual environments and pip
 Objective: isolate project dependencies and ensure pip targets the intended interpreter.
 
+### Why do we need a virtual environment?
+A library is reusable code. A package is a distributable unit of software that can be installed. A dependency is software that your project needs to work. NumPy, for example, is a library for numerical computation.
+
+Imagine two AI projects on the same computer:
+- Project A requires NumPy 1.26.4.
+- Project B requires NumPy 2.2.6.
+
+Installing both versions into the same environment can cause conflicts. A virtual environment gives each project its own installed packages and Python executable (often linked to an existing installation). It does not require installing Python from scratch and is not an operating-system security sandbox.
+
+### What is pip?
+pip is Python's package installer. It downloads and installs packages and their required dependencies, typically from the Python Package Index (PyPI), an online package repository.
+
+A virtual environment determines which project environment is used; pip installs packages into the environment associated with the interpreter used to run it. Activation changes the terminal's PATH so that the virtual environment's Python is selected by default. Activation is convenient but not mandatory.
+
+### Example: two projects with different dependencies
+Using Python 3.12 or 3.13 for general coursework is reasonable, but use Python 3.12 for this particular example because NumPy 1.26.4 does not support Python 3.13.
+
+In Project A's directory, run:
+```bash
+python -m venv .venv
+```
+Activate it using the platform-specific commands below, then run:
+```bash
+python -m pip install numpy==1.26.4
+python -m pip show numpy
+deactivate
+```
+In Project B's separate directory, create and activate another .venv, then run:
+```bash
+python -m pip install numpy==2.2.6
+python -m pip show numpy
+deactivate
+```
+Expected: Project A reports version 1.26.4 and Project B reports 2.2.6. The double equals pins an exact package version. These installation examples require internet access and compatible packages; they have not been independently executed.
+
+### Understanding the commands
+- `python -m venv .venv`: the -m option runs a module as a program; venv is the standard-library module that creates virtual environments. .venv is the chosen directory name.
+- `python -m pip install numpy`: runs pip using the selected interpreter and installs NumPy.
+- `python -m pip freeze`: lists installed distributions in a format commonly used to record dependency versions.
+- `deactivate`: restores the terminal's previous PATH after activation.
+
+In AI engineering, isolation matters because libraries such as PyTorch, TensorFlow, NumPy and Transformers may have different compatibility requirements. Virtual environments isolate packages, but do not automatically resolve incompatible requirements within one project.
+
+### Create and inspect an environment
+
 ```bash
 python -m venv .venv
 # macOS/Linux:
