@@ -220,19 +220,50 @@ The command creates a directory containing a Python executable (which may be a l
 
 In AI engineering, isolation matters because libraries such as PyTorch, TensorFlow, NumPy and Transformers may have different compatibility requirements. Virtual environments isolate packages, but do not automatically resolve incompatible requirements within one project.
 
-### Create and inspect an environment
+### First-time setup (create once)
+
+Open a terminal in your project directory. The relative path .venv creates the environment inside the current directory. Multiple projects can share an environment, but separate environments are recommended to avoid dependency conflicts.
 
 ```bash
 python -m venv .venv
-# macOS/Linux:
+```
+
+### Activate the environment (each new terminal session)
+
+**Windows PowerShell:**
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**macOS/Linux (Bash or Zsh):**
+```bash
 source .venv/bin/activate
-# Windows PowerShell (instead):
-# .venv\Scripts\Activate.ps1
+```
+
+Run only the command for your shell. The source command executes the activation script in the current shell so its PATH changes persist. On Windows, the PowerShell script performs the equivalent setup. Activation prepends the environment's executable directory to PATH, so python normally selects the virtual environment. The prompt may show (.venv). Activation is optional if you invoke the environment's Python executable directly.
+
+### Verify and install packages
+
+After activation, on either platform:
+```bash
 python -m pip --version
 python -c "import sys; print(sys.executable)"
+python -m pip install numpy
 python -m pip freeze
 ```
-Expected: interpreter and pip paths refer to .venv after activation. A fresh environment may have no project packages.
+The first two commands verify pip and interpreter paths; they do not activate anything. Expected: both paths refer to .venv.
+
+### Reuse the existing environment tomorrow
+
+Closing the terminal or shutting down the laptop does not delete .venv or its installed packages. Activation is session-specific.
+
+1. Open a new terminal and navigate to the same project directory.
+2. Activate the existing environment using the Windows or macOS/Linux command above.
+3. Verify with python -m pip --version if needed.
+4. Run your Python program. Do not recreate the environment or reinstall packages unless necessary.
+
+Run `deactivate` when finished to restore the previous PATH. This does not delete packages or the environment. An editor may activate the selected environment automatically.
+
 Exercise: create a second environment and compare interpreter paths. Never commit .venv.
 Interview: Why python -m pip? It selects pip using the chosen Python interpreter. Is venv a security sandbox? No; it isolates Python dependencies, not OS permissions.
 [Reference](https://docs.python.org/3/tutorial/venv.html)
