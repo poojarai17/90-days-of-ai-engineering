@@ -48,7 +48,7 @@ Interview: Why does input("...") + 1 fail? A string and integer cannot be added 
 Objective: understand how Python organizes reusable code, keeps names separate, and loads code from other modules.
 
 ### What is a module?
-A module is a unit of Python code containing definitions or statements, often stored in a .py file. For example, helper.py can contain a variable called count and a function called double. The statement `import helper` loads the module and binds the name helper in the importing code. Not all modules are Python source files; some are built into the interpreter or implemented as compiled extensions.
+A module is a unit of Python code containing definitions or statements, often stored in a .py file. For example, calculator.py can contain a function called add. The statement `import calculator` loads the module and binds the name calculator in the importing code. Not all modules are Python source files; some are built into the interpreter or implemented as compiled extensions.
 
 **Example — module**
 
