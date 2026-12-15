@@ -1,7 +1,23 @@
 # Day 1 — Syntax, environments and Git
 
 ## 1. Indentation, comments, identifiers and keywords
-Objective: understand how Python recognizes blocks and names. Indentation is syntax, not decoration. Use four spaces per level; mixing tabs and spaces can cause TabError. Comments begin with # outside strings. Identifiers are case-sensitive and cannot be reserved keywords.
+Objective: understand how Python recognizes blocks and names. Indentation is syntax, not decoration. Use four spaces per level as recommended by PEP 8 (Python's style guide); exactly four spaces is a convention, not a language requirement. Mixing tabs and spaces can cause TabError. A comment is explanatory text ignored during execution; it begins with # outside strings.
+
+### What is an identifier?
+An identifier is a name used to refer to something in a program, such as a variable (a name bound to a value), function, class or module. In `age = 30`, `age` is the identifier. In `token_count = 100`, `token_count` is the identifier.
+
+### What is a keyword?
+A keyword is a word with special grammatical meaning in Python, such as `if`, `else`, `for` or `class`. Reserved keywords cannot be used as ordinary identifiers.
+
+### Identifier rules
+- Letters and underscores can start a name; digits can appear after the first character. Python also supports many Unicode letters.
+- Spaces and hyphens are not allowed.
+- Names are case-sensitive: `age`, `Age` and `AGE` are distinct.
+- Reserved keywords cannot be identifiers. Soft keywords have special meaning only in certain contexts.
+
+Examples: `age`, `_count`, `token_count2` are valid; `2count`, `token-count`, `class` are not valid variable names.
+
+The standard-library `keyword` module provides `iskeyword()` to check reserved keywords. The string method `isidentifier()` checks whether text has valid identifier syntax; it does not reject reserved keywords, so both checks are needed to validate an ordinary variable name.
 
 ```python
 import keyword
