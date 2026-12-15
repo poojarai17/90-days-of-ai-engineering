@@ -1,13 +1,5 @@
 # Day 1 · Topic 1 — Python interpreter, scripts and REPL
 
-Estimated study time: 35–45 minutes. Examples assume Python 3 and CPython unless stated otherwise.
-
-## Learning objectives
-- Distinguish Python (the language), CPython (an implementation), the interpreter, a script and an interactive REPL.
-- Explain what happens when running a Python file, including compilation to bytecode.
-- Choose the appropriate execution environment for experimentation, automation and production AI.
-- Reproduce the examples and answer the interview questions without memorizing definitions.
-
 ## 1. What is the interpreter?
 Python is a language; CPython is its standard and widely used implementation. The interpreter is the runtime that executes Python code. In CPython, source code is parsed and compiled to a code object containing bytecode, which the evaluation machinery executes.
 
@@ -155,5 +147,3 @@ CPython may cache bytecode for imported modules in __pycache__ as .pyc files. Th
 - [ ] Commit your exercise files and notes.
 
 Suggested commit: `day-1: demonstrate Python execution environments`
-
-Interview questions are representative practice, not verified company-specific questions. External links are references; examples are supplied with expected behavior but have not been executed as part of this lesson creation.
