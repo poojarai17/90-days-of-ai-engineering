@@ -1,13 +1,24 @@
 # Day 1 — Python setup, interpreter, syntax, environments and Git
 
-## Install Python
+## Contents
+
+- [1. Python installation and project setup](#1-python-installation-and-project-setup)
+- [2. Interpreter, scripts and REPL](#2-interpreter-scripts-and-repl)
+- [3. Syntax, environments and Git](#3-syntax-environments-and-git)
+
+---
+
+## 1. Python installation and project setup
+
+
+### 1.1 Install Python
 Use CPython 3.12 or 3.13 as a conservative starting point for this course; later AI libraries may have their own version requirements.
 
 - Windows: download Python from https://www.python.org/downloads/windows/. If the installer offers an option to add Python to PATH, enable it. PATH is the list of directories your operating system searches for executable commands.
 - macOS: use the installer from https://www.python.org/downloads/macos/. Use python3 in Terminal.
 - Ubuntu/Debian: open Terminal and run sudo apt update followed by sudo apt install python3 python3-venv python3-pip. Do not replace the operating system's Python.
 
-## Verify installation
+### 1.2 Verify installation
 Open PowerShell on Windows or Terminal on macOS/Linux. A terminal is an application for entering commands.
 
 Windows:
@@ -24,10 +35,10 @@ Expect a Python 3 version and the path to its executable. The -c option executes
 
 Throughout the course, replace python with py or python3 if your system requires it.
 
-## Set up an editor
+### 1.3 Set up an editor
 Install VS Code from https://code.visualstudio.com/ and the Microsoft Python extension from its Extensions panel.
 
-## Create your first Python project
+### 1.4 Create your first Python project
 A project is a directory (folder) containing source files and any related configuration, data, or dependencies. A basic Python project needs no special initialization command.
 
 1. In File Explorer (Windows) or Finder (macOS), or your Linux file manager, create a folder named `ai-engineering-practice` in a location you can find again.
@@ -81,9 +92,9 @@ macOS/Linux:
 python3 hello.py
 ```
 
-Expected output: Hello, Python!
+**Expected output:** Hello, Python!
 
-## Prepare two separate projects for the virtual environment exercise
+### 1.5 Prepare two separate projects for the virtual environment exercise
 Create two sibling folders using your file manager: project-a and project-b. Open each separately in VS Code and create a main.py file in each, using the same print example above. Save and run each file from its own project terminal.
 
 ```text
@@ -100,10 +111,12 @@ These are independent projects. Later, in the Virtual environments and pip secti
 - [ ] Both practice projects created and their main.py files executed from their respective directories.
 
 
-# Interpreter, scripts and REPL
+---
+
+## 2. Interpreter, scripts and REPL
 
 
-## 1. What is the interpreter?
+### 2.1 What is the interpreter?
 Python is a language; CPython is its standard and widely used implementation. The interpreter is the runtime that executes Python code. In CPython, source code is parsed and compiled to a code object containing bytecode, which the evaluation machinery executes.
 
 The execution flow (vertical, plain text for reliable rendering):
@@ -130,7 +143,7 @@ PVM / evaluation engine
 Result or exception
 ```
 
-### What is the Python Virtual Machine (PVM)?
+#### 2.1.1 What is the Python Virtual Machine (PVM)?
 
 PVM is a conceptual name for the bytecode execution machinery inside CPython, not a separate application or an independently standardized VM. CPython's evaluation engine executes instructions in code objects using execution frames and an operand stack. Frames track local variables, execution position and other execution state. The wider runtime supplies object operations, memory management and exception handling.
 
@@ -145,7 +158,7 @@ print(add(10, 20))  # 30
 
 Conceptually, the engine loads a and b onto the operand stack, performs addition using Python's object/type rules, and returns the result. Exact bytecode instructions depend on the CPython version. The next section on inspecting bytecode explains how to view these instructions using Python's standard library.
 
-## 2. What is a script?
+### 2.2 What is a script?
 A script is a file of Python source code. Create main.py:
 ```python
 name = "AI Engineer"
@@ -155,11 +168,11 @@ Run:
 ```bash
 python main.py
 ```
-Expected output: Hello, AI Engineer
+**Expected output:** Hello, AI Engineer
 
 The file is compiled before its top-level code executes. Syntax errors in that file can prevent execution entirely; runtime errors can occur after earlier statements have executed. Each ordinary command-line invocation starts a fresh process.
 
-### Command-line options and arguments
+#### 2.2.1 Command-line options and arguments
 
 A command-line argument is a value supplied when launching a program from a terminal. The shell separates the command into words (quotes group words together). Python distinguishes interpreter options from arguments passed to your program.
 
@@ -169,7 +182,7 @@ A command-line argument is a value supplied when launching a program from a term
 python -c "print(2 + 3)"
 ```
 
-Expected output: 5. The -c option tells Python to execute the following string as Python source code without creating a file.
+**Expected output:** 5. The -c option tells Python to execute the following string as Python source code without creating a file.
 
 **Run a module with -m**
 
@@ -198,7 +211,7 @@ Run:
 python arguments_demo.py Alice 25
 ```
 
-Expected output:
+**Expected output:**
 
 ```text
 ['arguments_demo.py', 'Alice', '25']
@@ -212,13 +225,13 @@ Try passing a name with spaces:
 python arguments_demo.py "Alice Smith" 25
 ```
 
-Expected output: ['arguments_demo.py', 'Alice Smith', '25'].
+**Expected output:** ['arguments_demo.py', 'Alice Smith', '25'].
 
 Interpreter options such as -c and -m control Python itself. Script arguments after the script name are delivered to your program. Function arguments, such as 2 and 3 in add(2, 3), are values passed to a function inside Python code. These are different mechanisms. Later, argparse can help parse and validate command-line arguments.
 
 On systems where python is unavailable, use the working py or python3 command established in Topic 0.
 
-## 3. What is a REPL?
+### 2.3 What is a REPL?
 REPL means Read, Evaluate, Print, Loop. It is an **interactive Python shell** that lets developers enter Python code, execute it immediately, observe results and continue entering instructions while retaining session state. No Python source file needs to be created or saved.
 
 The terminal is the application through which you access the shell; the REPL is the interactive execution environment itself.
@@ -240,7 +253,7 @@ To exit, type exit() or send end-of-file (EOF): Ctrl+Z followed by Enter on Wind
 
 The prompts and output are illustrative; type only the expressions after the prompts. The REPL retains variables during the session and displays the representation of non-None expression results automatically. A script does not automatically print bare expression results.
 
-## 4. Compare execution environments
+### 2.4 Compare execution environments
 
 | Environment | Best use | State |
 |---|---|---|
@@ -250,7 +263,7 @@ The prompts and output are illustrative; type only the expressions after the pro
 
 A notebook may work only because an earlier cell created a variable. Restart the kernel and run all cells in order to detect hidden dependencies. For production, extract reusable logic into modules and test it.
 
-## 5. Inspect bytecode
+### 2.5 Inspect bytecode
 
 Before writing any code, understand the tools involved:
 
@@ -275,7 +288,7 @@ Run `python inspect_code.py` in your terminal. Expect a listing of bytecode inst
 
 CPython may cache bytecode for imported modules in __pycache__ as .pyc files. This can reduce compilation overhead on later imports; it does not eliminate execution. Running a file directly does not normally create a .pyc for that main script.
 
-## 6. Hands-on exercise
+### 2.6 Hands-on exercise
 1. Run 2 + 3 in the REPL. Observe 5.
 2. Put only 2 + 3 in a script. Run it; observe no output.
 3. Change the script to print(2 + 3). Observe 5.
@@ -283,7 +296,7 @@ CPython may cache bytecode for imported modules in __pycache__ as .pyc files. Th
 5. Disassemble the add function above and explain the output in your own words.
 6. Optional: create a notebook with two dependent cells; restart the kernel and run the second cell first. Explain the failure.
 
-## 7. Interview questions and model answers
+### 2.7 Interview questions and model answers
 
 **Is Python compiled or interpreted?** In CPython, source is compiled to bytecode and then executed by the runtime. Python as a language does not mandate one implementation strategy.
 
@@ -300,19 +313,21 @@ CPython may cache bytecode for imported modules in __pycache__ as .pyc files. Th
 **How would you debug a notebook that works but a script fails?** Restart and run all cells, check interpreter and dependency versions, working directory, environment variables and initialization order. Reproduce in a clean environment.
 
 
-# Syntax, environments and Git
+---
+
+## 3. Syntax, environments and Git
 
 
-## 1. Indentation, comments, identifiers and keywords
-Objective: understand how Python recognizes blocks and names. Indentation is syntax, not decoration. Use four spaces per level as recommended by PEP 8 (Python's style guide); exactly four spaces is a convention, not a language requirement. Mixing tabs and spaces can cause TabError. A comment is explanatory text ignored during execution; it begins with # outside strings.
+### 3.1 Indentation, comments, identifiers and keywords
+**Learning objective:** understand how Python recognizes blocks and names. Indentation is syntax, not decoration. Use four spaces per level as recommended by PEP 8 (Python's style guide); exactly four spaces is a convention, not a language requirement. Mixing tabs and spaces can cause TabError. A comment is explanatory text ignored during execution; it begins with # outside strings.
 
-### What is an identifier?
+#### 3.1.1 What is an identifier?
 An identifier is a name used to refer to something in a program, such as a variable (a name bound to a value), function, class or module. In `age = 30`, `age` is the identifier. In `token_count = 100`, `token_count` is the identifier.
 
-### What is a keyword?
+#### 3.1.2 What is a keyword?
 A keyword is a word with special grammatical meaning in Python, such as `if`, `else`, `for` or `class`. Reserved keywords cannot be used as ordinary identifiers.
 
-### Identifier rules
+#### 3.1.3 Identifier rules
 - Letters and underscores can start a name; digits can appear after the first character. Python also supports many Unicode letters.
 - Spaces and hyphens are not allowed.
 - Names are case-sensitive: `age`, `Age` and `AGE` are distinct.
@@ -330,16 +345,18 @@ if True:
 print(keyword.iskeyword("class"))
 print("token_count".isidentifier())
 ```
-Expected: 100, True, True on separate lines.
-Exercise: remove the indentation and explain IndentationError. Try naming a variable class.
-Interview: Why does Python require indentation? It uses indentation to delimit suites rather than braces. Are soft keywords always reserved? No, their meaning depends on grammatical context.
+**Expected output:** 100, True, True on separate lines.
+
+**Practice:** remove the indentation and explain IndentationError. Try naming a variable class.
+
+**Interview check:** Why does Python require indentation? It uses indentation to delimit suites rather than braces. Are soft keywords always reserved? No, their meaning depends on grammatical context.
 [Reference](https://docs.python.org/3/reference/lexical_analysis.html)
 
-## 2. Input and output — built-in functions
+### 3.2 Input and output — built-in functions
 
 Built-ins are available without importing a module. A function performs an operation when called. Arguments are values passed to it; parameters are the named inputs it accepts.
 
-### print()
+#### 3.2.1 print()
 `print(*objects, sep=' ', end='\n', file=None, flush=False)` writes text and returns None. The star indicates any number of positional objects.
 
 ```python
@@ -351,14 +368,14 @@ print("Hello", name)
 print("Hello " + name)
 print(f"Hello, {name}")
 ```
-Expected output: Hello, Alice, 30, Hello Alice, Hello Alice, Hello, Alice on separate lines. The plus joins strings; an f-string starts with f and evaluates expressions inside braces.
+**Expected output:** Hello, Alice, 30, Hello Alice, Hello Alice, Hello, Alice on separate lines. The plus joins strings; an f-string starts with f and evaluates expressions inside braces.
 
 - sep: separator between objects (default space). `print("AI", "ML", sep="/")` displays AI/ML.
 - end: text after the last object (default newline). `print("A", end=""); print("B")` displays AB on one line.
 - file: writable text stream, normally standard output (the terminal in these examples). File writing is covered on Day 6.
 - flush: requests immediate delivery of buffered output. `print("Working", flush=True)` is useful for progress messages.
 
-### input()
+#### 3.2.2 input()
 `input(prompt='')` displays an optional prompt, reads a line and returns text without the trailing newline.
 ```python
 name = input("Name: ")
@@ -374,10 +391,10 @@ int converts integer text; the f-string evaluates the expression and .2f formats
 
 [Official built-in functions reference](https://docs.python.org/3/library/functions.html)
 
-## 3. Imports
-Objective: understand how Python organizes reusable code, keeps names separate, and loads code from other modules.
+### 3.3 Imports
+**Learning objective:** understand how Python organizes reusable code, keeps names separate, and loads code from other modules.
 
-### What is a module?
+#### 3.3.1 What is a module?
 A module is a unit of Python code containing definitions or statements, often stored in a .py file. For example, calculator.py can contain a function called add. The statement `import calculator` loads the module and binds the name calculator in the importing code. Not all modules are Python source files; some are built into the interpreter or implemented as compiled extensions.
 
 **Example — module**
@@ -394,7 +411,7 @@ print(calculator.add(2, 3))
 ```
 Run main.py. Output: `5`. Here calculator is the module containing reusable code.
 
-### What is a namespace?
+#### 3.3.2 What is a namespace?
 A namespace is a mapping between names and the objects they refer to. Each module has its own global namespace. If helper.py and main.py both define count, their names do not conflict. After importing helper, use `helper.count` to access its count. The dot accesses an attribute of the module.
 
 **Example — namespace**
@@ -412,7 +429,7 @@ print(count)
 ```
 Output: `10` followed by `20` on separate lines. Both names are count, but they belong to different module namespaces.
 
-### What is import-time execution?
+#### 3.3.3 What is import-time execution?
 Top-level code is code outside function or class bodies, at the module level. On the first successful ordinary import in a running Python process, Python executes the module's top-level code. A function definition creates a function object, but its body runs only when called.
 
 **Example — import-time execution**
@@ -431,7 +448,7 @@ import startup
 print("Before function call")
 startup.greet()
 ```
-Expected output:
+**Expected output:**
 ```text
 Module loaded
 Before function call
@@ -439,7 +456,7 @@ Hello
 ```
 The top-level print executes on the first import; the second import normally uses the cached module. The function body runs only when greet is called.
 
-### Combined example
+#### 3.3.4 Combined example
 
 For example, create helper.py:
 ```python
@@ -471,7 +488,7 @@ In production AI systems, avoid unintentionally loading large models, making net
 
 In short: a module organizes code, a namespace organizes names, and import-time execution describes what happens when a module is loaded.
 
-### Importing a specific function
+#### 3.3.5 Importing a specific function
 The following separate exercise replaces the previous example files. The from-import syntax binds the selected function directly in the importing module's namespace.
 
 Create helper.py:
@@ -485,14 +502,16 @@ from helper import double
 print(double(5))
 ```
 Run python main.py; expected 10.
-Exercise: add print("loaded") to helper.py and import helper twice in a fresh script. Observe one initial message.
-Interview: What causes circular import failures? Modules may access names in partially initialized modules. Avoid cyclic dependencies and unnecessary import-time work.
+
+**Practice:** add print("loaded") to helper.py and import helper twice in a fresh script. Observe one initial message.
+
+**Interview check:** What causes circular import failures? Modules may access names in partially initialized modules. Avoid cyclic dependencies and unnecessary import-time work.
 [Reference](https://docs.python.org/3/tutorial/modules.html)
 
-## 4. Virtual environments and pip
-Objective: isolate project dependencies and ensure pip targets the intended interpreter.
+### 3.4 Virtual environments and pip
+**Learning objective:** isolate project dependencies and ensure pip targets the intended interpreter.
 
-### Why do we need a virtual environment?
+#### 3.4.1 Why do we need a virtual environment?
 A library is reusable code. A package is a distributable unit of software that can be installed. A dependency is software that your project needs to work. NumPy, for example, is a library for numerical computation.
 
 Imagine two AI projects on the same computer:
@@ -501,13 +520,13 @@ Imagine two AI projects on the same computer:
 
 Installing both versions into the same environment can cause conflicts. A virtual environment gives each project its own installed packages and Python executable (often linked to an existing installation). It does not require installing Python from scratch and is not an operating-system security sandbox.
 
-### What is pip?
+#### 3.4.2 What is pip?
 pip is Python's package installer. It downloads and installs packages and their required dependencies, typically from the Python Package Index (PyPI), an online package repository.
 
 A virtual environment determines which project environment is used; pip installs packages into the environment associated with the interpreter used to run it. Activation changes the terminal's PATH so that the virtual environment's Python is selected by default. Activation is convenient but not mandatory.
 
-### Understanding the commands
-#### Breaking down `python -m venv .venv`
+#### 3.4.3 Understanding the commands
+##### Breaking down `python -m venv .venv`
 
 | Part | Meaning |
 | --- | --- |
@@ -522,14 +541,14 @@ The command creates a directory containing a Python executable (which may be a l
 
 **Creating is not activating.** This command creates the environment but does not change which interpreter your terminal uses. Activation is a separate step using the platform-specific commands in the next setup section.
 
-#### Other commands
+##### Other commands
 - `python -m pip install numpy`: runs pip using the selected interpreter and installs NumPy.
 - `python -m pip freeze`: lists installed distributions in a format commonly used to record dependency versions.
 - `deactivate`: restores the terminal's previous PATH after activation.
 
 In AI engineering, isolation matters because libraries such as PyTorch, TensorFlow, NumPy and Transformers may have different compatibility requirements. Virtual environments isolate packages, but do not automatically resolve incompatible requirements within one project.
 
-### First-time setup (create once)
+#### 3.4.4 First-time setup (create once)
 
 Open a terminal in your project directory. The relative path .venv creates the environment inside the current directory. Multiple projects can share an environment, but separate environments are recommended to avoid dependency conflicts.
 
@@ -537,7 +556,7 @@ Open a terminal in your project directory. The relative path .venv creates the e
 python -m venv .venv
 ```
 
-### Activate the environment (each new terminal session)
+#### 3.4.5 Activate the environment (each new terminal session)
 
 **Windows PowerShell:**
 The command below runs the automatically generated Activate.ps1 PowerShell script inside the Scripts folder of .venv. The initial .\\ means the current directory.
@@ -552,7 +571,7 @@ source .venv/bin/activate
 
 Run only the command for your shell. The source command executes the activation script in the current shell so its PATH changes persist. On Windows, the PowerShell script performs the equivalent setup. Activation prepends the environment's executable directory to PATH, so python normally selects the virtual environment. The prompt may show (.venv). Activation is optional if you invoke the environment's Python executable directly.
 
-### Verify and install packages
+#### 3.4.6 Verify and install packages
 
 After activation, on either platform:
 ```bash
@@ -563,7 +582,7 @@ python -m pip freeze
 ```
 The first two commands verify pip and interpreter paths; they do not activate anything. Expected: both paths refer to .venv.
 
-### Reuse the existing environment tomorrow
+#### 3.4.7 Reuse the existing environment tomorrow
 
 Closing the terminal or shutting down the laptop does not delete .venv or its installed packages. Activation is session-specific.
 
@@ -574,7 +593,7 @@ Closing the terminal or shutting down the laptop does not delete .venv or its in
 
 Run `deactivate` when finished to restore the previous PATH. This does not delete packages or the environment. An editor may activate the selected environment automatically.
 
-### Example: two projects with different dependencies
+#### 3.4.8 Example: two projects with different dependencies
 Using Python 3.12 or 3.13 for general coursework is reasonable, but use Python 3.12 for this particular example because NumPy 1.26.4 does not support Python 3.13.
 
 In Project A's directory, run:
@@ -593,14 +612,16 @@ python -m pip install numpy==2.2.6
 python -m pip show numpy
 deactivate
 ```
-Expected: Project A reports version 1.26.4 and Project B reports 2.2.6. The double equals pins an exact package version. These installation examples require internet access and compatible packages; they have not been independently executed.
+**Expected output:** Project A reports version 1.26.4 and Project B reports 2.2.6. The double equals pins an exact package version. These installation examples require internet access and compatible packages; they have not been independently executed.
 
-Exercise: create a second environment and compare interpreter paths. Never commit .venv.
-Interview: Why python -m pip? It selects pip using the chosen Python interpreter. Is venv a security sandbox? No; it isolates Python dependencies, not OS permissions.
+
+**Practice:** create a second environment and compare interpreter paths. Never commit .venv.
+
+**Interview check:** Why python -m pip? It selects pip using the chosen Python interpreter. Is venv a security sandbox? No; it isolates Python dependencies, not OS permissions.
 [Reference](https://docs.python.org/3/tutorial/venv.html)
 
-## 5. Git and gitignore
-Objective: distinguish working tree, staging area, local history and remote. A commit records staged changes; push transfers commits to a remote.
+### 3.5 Git and gitignore
+**Learning objective:** distinguish working tree, staging area, local history and remote. A commit records staged changes; push transfers commits to a remote.
 Create .gitignore containing:
 ```text
 .venv/
@@ -615,7 +636,9 @@ git diff --cached
 git commit -m "day-1: practice syntax imports and environment"
 git status
 ```
-Expected: a new local commit, with no staged changes afterward if no other files changed.
-Exercise: modify main.py and compare git diff with git diff --cached before and after staging.
-Interview: Does gitignore remove tracked secrets? No. Remove tracked files appropriately and rotate exposed credentials; history may still contain them. What is the difference between commit and push? Local snapshot versus transferring commits to a remote.
+**Expected output:** a new local commit, with no staged changes afterward if no other files changed.
+
+**Practice:** modify main.py and compare git diff with git diff --cached before and after staging.
+
+**Interview check:** Does gitignore remove tracked secrets? No. Remove tracked files appropriately and rotate exposed credentials; history may still contain them. What is the difference between commit and push? Local snapshot versus transferring commits to a remote.
 [Git reference](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
