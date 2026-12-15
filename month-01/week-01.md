@@ -9,7 +9,8 @@ Daily budget: 90 min concepts, 90 min hands-on, 45 min interview practice, 15 mi
 ## Day 1: Setup, syntax and Git
 
 ### Topic-specific learning resources
-- [Interpreter, script, REPL](https://docs.python.org/3/tutorial/interpreter.html)
+- [Interpreter, script, REPL — complete study guide](week-01/day-01/01-interpreter-script-repl.md)
+- [Official reference: using the Python interpreter](https://docs.python.org/3/tutorial/interpreter.html)
 - [Indentation, comments, identifiers, keywords](https://docs.python.org/3/reference/lexical_analysis.html)
 - [print/input](https://docs.python.org/3/library/functions.html)
 - [Imports](https://docs.python.org/3/tutorial/modules.html)
