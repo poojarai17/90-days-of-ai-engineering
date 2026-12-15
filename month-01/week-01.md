@@ -237,6 +237,11 @@
 - [ ] Big-O basics
 - [ ] review all concepts
 
+### Built-in functions revision
+- Predict outputs before running; explain return values, mutation, short-circuiting, iterator exhaustion and type conversion.
+- Practice choosing built-ins rather than implementing unnecessary loops.
+- [Official built-in reference](https://docs.python.org/3/library/functions.html)
+
 ### Practical exercise
 - [ ] Run tests, solve one unseen collection problem independently, explain code and commit documentation.
 
