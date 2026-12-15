@@ -50,11 +50,66 @@ Objective: understand how Python organizes reusable code, keeps names separate, 
 ### What is a module?
 A module is a unit of Python code containing definitions or statements, often stored in a .py file. For example, helper.py can contain a variable called count and a function called double. The statement `import helper` loads the module and binds the name helper in the importing code. Not all modules are Python source files; some are built into the interpreter or implemented as compiled extensions.
 
+**Example — module**
+
+Create `calculator.py`:
+```python
+def add(a, b):
+    return a + b
+```
+Create `main.py` beside it:
+```python
+import calculator
+print(calculator.add(2, 3))
+```
+Run main.py. Output: `5`. Here calculator is the module containing reusable code.
+
 ### What is a namespace?
 A namespace is a mapping between names and the objects they refer to. Each module has its own global namespace. If helper.py and main.py both define count, their names do not conflict. After importing helper, use `helper.count` to access its count. The dot accesses an attribute of the module.
 
+**Example — namespace**
+
+Create `settings.py`:
+```python
+count = 10
+```
+Create `main.py` beside it:
+```python
+import settings
+count = 20
+print(settings.count)
+print(count)
+```
+Output: `10` followed by `20` on separate lines. Both names are count, but they belong to different module namespaces.
+
 ### What is import-time execution?
 Top-level code is code outside function or class bodies, at the module level. On the first successful ordinary import in a running Python process, Python executes the module's top-level code. A function definition creates a function object, but its body runs only when called.
+
+**Example — import-time execution**
+
+Create `startup.py`:
+```python
+print("Module loaded")
+
+def greet():
+    print("Hello")
+```
+Create `main.py` beside it:
+```python
+import startup
+import startup
+print("Before function call")
+startup.greet()
+```
+Expected output:
+```text
+Module loaded
+Before function call
+Hello
+```
+The top-level print executes on the first import; the second import normally uses the cached module. The function body runs only when greet is called.
+
+### Combined example
 
 For example, create helper.py:
 ```python
